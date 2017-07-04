@@ -1,6 +1,10 @@
-# Researches and other Resources
+# Articles and Resources
 
 * [History of Persian Desktop Publishing ](History-of-Persian-Desktop-Publishing)
+
+# Software and Language Tools
+
+* See [Downloads](Downloads) page for available packages.
 
 # Community
 
