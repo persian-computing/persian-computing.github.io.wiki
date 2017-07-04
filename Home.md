@@ -1,12 +1,14 @@
-# Articles and Resources
+Persian Computing Wiki
+
+## Articles and Resources
 
 * [History of Persian Desktop Publishing ](History-of-Persian-Desktop-Publishing)
 
-# Software and Language Tools
+## Software and Language Tools
 
 * See [Downloads](Downloads) page for available packages.
 
-# Community
+## Community
 
 We use mailing lists main announcements and discussions.
 
