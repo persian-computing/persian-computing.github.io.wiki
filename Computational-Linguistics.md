@@ -1,3 +1,5 @@
+# Computational Linguistics 
+
 Resources for Persian Computational Linguistics
 
 ## Databases
