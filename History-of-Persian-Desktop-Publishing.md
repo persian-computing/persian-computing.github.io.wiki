@@ -9,15 +9,24 @@ Shabakeh (Network) Magazine (ماهنامهٔ شبکه) is an Iranian informatio
 
 ## Issue 39 (2004)
 
-(TBD.)
+* {{ArticleBox|Shabakeh Magazine-1382-39-127.pdf}}
+* {{ArticleBox|Shabakeh_Magazine-1382-39-129.pdf}}
+* {{ArticleBox|Shabakeh_Magazine-1382-39-133.pdf}}
+* {{ArticleBox|Shabakeh_Magazine-1382-39-136.pdf}}
+* {{ArticleBox|Shabakeh_Magazine-1382-39-139.pdf}}
+* {{ArticleBox|Shabakeh_Magazine-1382-39-144.pdf}}
+* {{ArticleBox|Shabakeh_Magazine-1382-39-148.pdf}}
+* {{ArticleBox|Shabakeh_Magazine-1382-39-152.pdf}}
+* {{ArticleBox|Shabakeh_Magazine-1382-39-155.pdf}}
+* {{ArticleBox|Shabakeh_Magazine-1382-39-157.pdf}}
 
 ## Issue 43 (2004)
 
-(TBD.)
+* {{ArticleBox|Shabakeh_Magazine-1383-43-108.pdf}}
 
 ## Issue 51 (2004)
 
-(TBD.)
+* {{ArticleBox|Shabakeh_Magazine-1383-51-130.pdf}}
 
 # Iran Print Magazine
 
@@ -27,4 +36,7 @@ Iran Print (ماهنامهٔ صنعت چاپ), an Iranian printing industry mont
 
 ## Issue 365 (2012)
 
-(TBD.)
+* {{ArticleBox|Iran_Print_Magazine-1391-365-22.pdf}}
+* {{ArticleBox|Iran_Print_Magazine-1391-365-32.pdf}}
+* {{ArticleBox|Iran_Print_Magazine-1391-365-35.pdf}}
+* {{ArticleBox|Iran_Print_Magazine-1391-365-36.pdf}}
