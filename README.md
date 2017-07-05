@@ -1,5 +1,7 @@
 # Persian Computing Wiki
 
+![Persian Computing Logo](community/images/Persian-Computing-Logo.png)
+
 ## Articles and Resources
 
 -   [History of Persian Desktop
