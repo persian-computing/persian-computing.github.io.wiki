@@ -1,6 +1,4 @@
----
-title: How to Contribute to the Wiki
----
+# How to Contribute to the Wiki
 
 We use the GitHub built-in Wiki system as the content manager for Wiki pages published on the P-C website. Therefore, editing wiki page on the GitHub website, [like this article](https://github.com/persian-computing/persian-computing.github.io/wiki/History-of-Persian-Desktop-Publishing), will update pages on the website, [here](http://persian-computing.org/wiki/History-of-Persian-Desktop-Publishing).
 
