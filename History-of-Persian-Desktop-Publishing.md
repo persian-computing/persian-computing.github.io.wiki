@@ -24,9 +24,25 @@ monthly magazine founded in 1998 by Hormoz Pur Rostami.
     [*نشر رومیزی در ایران* (مدخل)، محمد هادی صباغ، ماهنامهٔ شبکه، شمارهٔ ۳۹، سال
     ۱۳۸۲](http://persian-computing.org/references/Shabakeh-Magazine/Shabakeh_Magazine-1382-39-127.pdf)
 
--   {{ArticleBox\|Shabakeh_Magazine-1382-39-129.pdf}}
+-   [*The Missing Dreamy Elegance of Persian Script*, Mohammad Ehsaee talks
+    about inelegance of print typefaces, Hadi Sabbagh, Shabakeh Magazine, Issue
+    39,
+    2003](http://persian-computing.org/references/Shabakeh-Magazine/Shabakeh_Magazine-1382-39-129.pdf)
 
--   {{ArticleBox\|Shabakeh_Magazine-1382-39-133.pdf}}
+    [*از زیبایی خیال‌انگیز خط فارسی خبری نیست*، سید محمد احصایی درباره
+    نازیبایی قلم‌های چاپی می‌گوید، محمد هادی صباغ، ماهنامهٔ شبکه، شمارهٔ
+    ۳۹، سال
+    ۱۳۸۲](http://persian-computing.org/references/Shabakeh-Magazine/Shabakeh_Magazine-1382-39-129.pdf)
+
+-   [*Computer is Taking the Place of Our Designers' Mind*, Ghobad Shiva and
+    pathology of computers entering the Iranian graphics design, Hadi Sabbagh,
+    Shabakeh Magazine, Issue 39,
+    2003](http://persian-computing.org/references/Shabakeh-Magazine/Shabakeh_Magazine-1382-39-133.pdf)
+
+    [*رایانه جای مغز طراحان ما نشسته است*، قباد شیوا و آسیب‌شناسی ورود
+    رایانه در گرافیک ایران، محمد هادی صباغ، ماهنامهٔ شبکه، شمارهٔ ۳۹، سال
+    ۱۳۸۲](http://persian-computing.org/references/Shabakeh-Magazine/Shabakeh_Magazine-1382-39-133.pdf)
+
 
 -   {{ArticleBox\|Shabakeh_Magazine-1382-39-136.pdf}}
 
