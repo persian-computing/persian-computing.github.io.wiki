@@ -1,6 +1,6 @@
-# Persian Computing Wiki
+# [Persian Computing Wiki](http://persian-computing.org/wiki/)
 
-![Persian Computing Logo](https://github.com/persian-computing/persian-computing.github.io/raw/master/community/images/Persian-Computing-Logo.png)
+![[Persian Computing Logo](http://persian-computing.org/)](https://github.com/persian-computing/persian-computing.github.io/raw/master/community/images/Persian-Computing-Logo.png)
 
 ## Articles and Resources
 
