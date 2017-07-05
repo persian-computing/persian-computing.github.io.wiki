@@ -23,7 +23,7 @@ founded in 1998 by Hormoz Pur Rostami.
     [*نشر رومیزی در ایران (مدخل)*، محمد هادی صباغ، ماهنامهٔ شبکه، شمارهٔ ۳۹، سال
     ۱۳۸۲](http://persian-computing.org/references/Shabakeh-Magazine/Shabakeh_Magazine-1382-39-127.pdf)
 
-    ![](http://persian-computing.org/references/Shabakeh-Magazine/Shabakeh_Magazine-1382-39-127.pdf.jpg)
+    ![[](http://persian-computing.org/references/Shabakeh-Magazine/Shabakeh_Magazine-1382-39-127.pdf)](http://persian-computing.org/references/Shabakeh-Magazine/Shabakeh_Magazine-1382-39-127.pdf.jpg)
 
 -   [*The Missing Dreamy Elegance of Persian Script*, Mohammad Ehsaee talks about
     inelegance of print typefaces, Hadi Sabbagh, Shabakeh Magazine, Issue 39,
@@ -33,6 +33,8 @@ founded in 1998 by Hormoz Pur Rostami.
     قلم‌های چاپی می‌گوید، محمد هادی صباغ، ماهنامهٔ شبکه، شمارهٔ ۳۹، سال
     ۱۳۸۲](http://persian-computing.org/references/Shabakeh-Magazine/Shabakeh_Magazine-1382-39-129.pdf)
 
+    ![[](http://persian-computing.org/references/Shabakeh-Magazine/Shabakeh_Magazine-1382-39-129.pdf)](http://persian-computing.org/references/Shabakeh-Magazine/Shabakeh_Magazine-1382-39-129.pdf.jpg)
+
 -   [*Computer is Taking the Place of Our Designers' Mind*, Ghobad Shiva and pathology of
     computers entering the Iranian graphics design, Hadi Sabbagh, Shabakeh Magazine, Issue 39,
     2003](http://persian-computing.org/references/Shabakeh-Magazine/Shabakeh_Magazine-1382-39-133.pdf)
@@ -40,6 +42,8 @@ founded in 1998 by Hormoz Pur Rostami.
     [*رایانه جای مغز طراحان ما نشسته است*، قباد شیوا و آسیب‌شناسی ورود رایانه در گرافیک
     ایران، محمد هادی صباغ، ماهنامهٔ شبکه، شمارهٔ ۳۹، سال
     ۱۳۸۲](http://persian-computing.org/references/Shabakeh-Magazine/Shabakeh_Magazine-1382-39-133.pdf)
+
+    ![[](http://persian-computing.org/references/Shabakeh-Magazine/Shabakeh_Magazine-1382-39-133.pdf)](http://persian-computing.org/references/Shabakeh-Magazine/Shabakeh_Magazine-1382-39-133.pdf.jpg)
 
 -   [*The Dreams I Had in My Mind…*, Interview with Hasan Firouzkhani, director of Mofid
     Publications and the first publisher to use digital typography, Hadi Sabbagh, Shabakeh
@@ -49,6 +53,8 @@ founded in 1998 by Hormoz Pur Rostami.
     حروفچینی دیجیتال بهره گرفت‎، محمد هادی صباغ، ماهنامهٔ شبکه، شمارهٔ ۳۹، سال
     ۱۳۸۲](http://persian-computing.org/references/Shabakeh-Magazine/Shabakeh_Magazine-1382-39-136.pdf)
 
+    ![[](http://persian-computing.org/references/Shabakeh-Magazine/Shabakeh_Magazine-1382-39-136.pdf)](http://persian-computing.org/references/Shabakeh-Magazine/Shabakeh_Magazine-1382-39-136.pdf.jpg)
+
 -   [*Zar (Gold) and Life*, Mohammad San'ati on production of the most successful Iranian
     typesetting application, Hadi Sabbagh, Shabakeh Magazine, Issue 39,
     2003](http://persian-computing.org/references/Shabakeh-Magazine/Shabakeh_Magazine-1382-39-139.pdf)
@@ -56,6 +62,8 @@ founded in 1998 by Hormoz Pur Rostami.
     [*زر و زندگی*، محمد صنعتی از تهیهٔ موفق‌ترین برنامهٔ نشر ایران می‌گوید، محمد هادی
     صباغ، ماهنامهٔ شبکه، شمارهٔ ۳۹، سال
     ۱۳۸۲](http://persian-computing.org/references/Shabakeh-Magazine/Shabakeh_Magazine-1382-39-139.pdf)
+
+    ![[](http://persian-computing.org/references/Shabakeh-Magazine/Shabakeh_Magazine-1382-39-139.pdf)](http://persian-computing.org/references/Shabakeh-Magazine/Shabakeh_Magazine-1382-39-139.pdf.jpg)
 
 -   [*Software is an Intellectual Property*, Interview with the creators of Naghsh, Hadi
     Sabbagh, Shabakeh Magazine, Issue 39,
@@ -65,6 +73,8 @@ founded in 1998 by Hormoz Pur Rostami.
     صباغ، ماهنامهٔ شبکه، شمارهٔ ۳۹، سال
     ۱۳۸۲](http://persian-computing.org/references/Shabakeh-Magazine/Shabakeh_Magazine-1382-39-144.pdf)
 
+    ![[](http://persian-computing.org/references/Shabakeh-Magazine/Shabakeh_Magazine-1382-39-144.pdf)](http://persian-computing.org/references/Shabakeh-Magazine/Shabakeh_Magazine-1382-39-144.pdf.jpg)
+
 -   [*If Alef Had Been Continued*, Producers of Alef talk about the necessity of a Persian
     publishing application, Hadi Sabbagh, Shabakeh Magazine, Issue 39,
     2003](http://persian-computing.org/references/Shabakeh-Magazine/Shabakeh_Magazine-1382-39-148.pdf)
@@ -73,6 +83,7 @@ founded in 1998 by Hormoz Pur Rostami.
     نرم‌افزار نشر فارسی می‌گویند، محمد هادی صباغ، ماهنامهٔ شبکه، شمارهٔ ۳۹، سال
     ۱۳۸۲](http://persian-computing.org/references/Shabakeh-Magazine/Shabakeh_Magazine-1382-39-148.pdf)
 
+    ![[](http://persian-computing.org/references/Shabakeh-Magazine/Shabakeh_Magazine-1382-39-148.pdf)](http://persian-computing.org/references/Shabakeh-Magazine/Shabakeh_Magazine-1382-39-148.pdf.jpg)
 
 -   [*I Will Publish the Persianization Code for Free*, Interview with Hossein Ebrahimi, the
     creator of Parnian applications, Hadi Sabbagh, Shabakeh Magazine, Issue 39,
@@ -82,6 +93,8 @@ founded in 1998 by Hormoz Pur Rostami.
     سری نرم‌افزارهای پرنیان، محمد هادی صباغ، ماهنامهٔ شبکه، شمارهٔ ۳۹، سال
     ۱۳۸۲](http://persian-computing.org/references/Shabakeh-Magazine/Shabakeh_Magazine-1382-39-152.pdf)
 
+    ![[](http://persian-computing.org/references/Shabakeh-Magazine/Shabakeh_Magazine-1382-39-152.pdf)](http://persian-computing.org/references/Shabakeh-Magazine/Shabakeh_Magazine-1382-39-152.pdf.jpg)
+
 -   [*Focus on Refining and Producing Print Typefaces*, Interview with Mohammad Farzaaneh,
     programmer and board member of Hamoonsoft, Hadi Sabbagh, Shabakeh Magazine, Issue 39,
     2003](http://persian-computing.org/references/Shabakeh-Magazine/Shabakeh_Magazine-1382-39-155.pdf)
@@ -89,6 +102,8 @@ founded in 1998 by Hormoz Pur Rostami.
     [*تمرکز بر اصلاح و تولید قلم‌های چاپی*، گفتگو با محمد فرزانه، برنامه‌نویس و عضو
     هیأت مدیره شرکت هامون، محمد هادی صباغ، ماهنامهٔ شبکه، شمارهٔ ۳۹، سال
     ۱۳۸۲](http://persian-computing.org/references/Shabakeh-Magazine/Shabakeh_Magazine-1382-39-155.pdf)
+
+    ![[](http://persian-computing.org/references/Shabakeh-Magazine/Shabakeh_Magazine-1382-39-155.pdf)](http://persian-computing.org/references/Shabakeh-Magazine/Shabakeh_Magazine-1382-39-155.pdf.jpg)
 
 -   [*It Was Inevitable*, Interview with the producers of Zarnegar for Windows, Hadi Sabbagh,
     Shabakeh Magazine, Issue 39,
@@ -98,6 +113,8 @@ founded in 1998 by Hormoz Pur Rostami.
     صباغ، ماهنامهٔ شبکه، شمارهٔ ۳۹، سال
     ۱۳۸۲](http://persian-computing.org/references/Shabakeh-Magazine/Shabakeh_Magazine-1382-39-157.pdf)
  
+    ![[](http://persian-computing.org/references/Shabakeh-Magazine/Shabakeh_Magazine-1382-39-157.pdf)](http://persian-computing.org/references/Shabakeh-Magazine/Shabakeh_Magazine-1382-39-157.pdf.jpg)
+
 ### Issue 43 (2004)
 
 -   [*The Business that Does Not Exist Anymore*, An analysis on the disappearance of Persian
@@ -108,6 +125,8 @@ founded in 1998 by Hormoz Pur Rostami.
     فارسی، علیرضا صالحی، ماهنامهٔ شبکه، شمارهٔ ۴۳، سال
     ۱۳۸۳](http://persian-computing.org/references/Shabakeh-Magazine/Shabakeh_Magazine-1383-43-108.pdf)
 
+    ![[](http://persian-computing.org/references/Shabakeh-Magazine/Shabakeh_Magazine-1383-43-108.pdf)](http://persian-computing.org/references/Shabakeh-Magazine/Shabakeh_Magazine-1383-43-108.pdf.jpg)
+
 ### Issue 51 (2004)
 
 -   [*Zarnegar and That's It*, Interview with Sinasoft chief staff, Hadi Sabbagh, Shabakeh
@@ -117,6 +136,8 @@ founded in 1998 by Hormoz Pur Rostami.
     [زرنگار و دیگر هیچ، گفت‌وگو با مسؤولان موسسه فرهنگی نرم‌افزاری سینا، ماهنامهٔ شبکه،
     شمارهٔ ۵۱، سال
     ۱۳۸۳](http://persian-computing.org/references/Shabakeh-Magazine/Shabakeh_Magazine-1383-51-130.pdf)
+
+    ![[](http://persian-computing.org/references/Shabakeh-Magazine/Shabakeh_Magazine-1383-51-130.pdf)](http://persian-computing.org/references/Shabakeh-Magazine/Shabakeh_Magazine-1383-51-130.pdf.jpg)
 
 ## Iran Print Magazine
 
@@ -136,6 +157,8 @@ founded in 1983.
     ساله نشر رومیزی در ایران، ماهنامهٔ صنعت چاپ، شمارهٔ ۳۶۵، خرداد
     ۱۳۹۱](http://persian-computing.org/references/Iran-Print-Magazine/Iran_Print_Magazine-1391-365-22.pdf)
 
+    ![[](http://persian-computing.org/references/Iran-Print-Magazine/Iran_Print_Magazine-1391-365-22.pdf)](http://persian-computing.org/references/Iran-Print-Magazine/Iran_Print_Magazine-1391-365-22.pdf.jpg)
+
 -   [*Movable Type in Software Formats*, Maryam, from Persianization to improving fonts and
     typography, Iran Print Magazine, Issue 365,
     2012](http://persian-computing.org/references/Iran-Print-Magazine/Iran_Print_Magazine-1391-365-32.pdf)
@@ -144,14 +167,20 @@ founded in 1983.
     تایپوگرافی، ماهنامهٔ صنعت چاپ، شمارهٔ ۳۶۵، خرداد
     ۱۳۹۱](http://persian-computing.org/references/Iran-Print-Magazine/Iran_Print_Magazine-1391-365-32.pdf)
 
+    ![[](http://persian-computing.org/references/Iran-Print-Magazine/Iran_Print_Magazine-1391-365-32.pdf)](http://persian-computing.org/references/Iran-Print-Magazine/Iran_Print_Magazine-1391-365-32.pdf.jpg)
+
 -   [*Neshan Magazine; Special Issue on Typography*, Iran Print Magazine, Issue 365,
     2012](http://persian-computing.org/references/Iran-Print-Magazine/Iran_Print_Magazine-1391-365-35.pdf)
 
     [*نشان؛ ویژه طراحی با تایپ، ماهنامهٔ صنعت چاپ*، شمارهٔ ۳۶۵، خرداد
     ۱۳۹۱](http://persian-computing.org/references/Iran-Print-Magazine/Iran_Print_Magazine-1391-365-35.pdf)
 
+    ![[](http://persian-computing.org/references/Iran-Print-Magazine/Iran_Print_Magazine-1391-365-35.pdf)](http://persian-computing.org/references/Iran-Print-Magazine/Iran_Print_Magazine-1391-365-35.pdf.jpg)
+
 -   [*Mo’alla Script and It’s Creator*, Iran Print Magazine, Issue 365,
     2012](http://persian-computing.org/references/Iran-Print-Magazine/Iran_Print_Magazine-1391-365-36.pdf)
 
     [*قلم معلی و پدید آورنده‌اش*، ماهنامهٔ صنعت چاپ، شمارهٔ ۳۶۵، خرداد
     ۱۳۹۱](http://persian-computing.org/references/Iran-Print-Magazine/Iran_Print_Magazine-1391-365-36.pdf)
+
+    ![[](http://persian-computing.org/references/Iran-Print-Magazine/Iran_Print_Magazine-1391-365-36.pdf)](http://persian-computing.org/references/Iran-Print-Magazine/Iran_Print_Magazine-1391-365-36.pdf.jpg)
