@@ -1,4 +1,4 @@
-# History of Persian Desktop Publishing 
+# History of Persian Desktop Publishing
 
 Most of the technology developed for Persian language in the computing
 environments are built on top of the existing ones in the publishing industry
@@ -18,7 +18,11 @@ monthly magazine founded in 1998 by Hormoz Pur Rostami.
 
 ### Issue 39 (2004)
 
--   {{ArticleBox\|Shabakeh Magazine-1382-39-127.pdf}}
+-   [*Desktop Publishing in Iran*, Hadi Sabbagh, Shabakeh Magazine, Issue 39,
+    2003](http://persian-computing.org/references/Shabakeh-Magazine/Shabakeh_Magazine-1382-39-127.pdf)
+
+    [*نشر رومیزی در ایران* (مدخل)، محمد هادی صباغ، ماهنامهٔ شبکه، شمارهٔ ۳۹، سال
+    ۱۳۸۲](http://persian-computing.org/references/Shabakeh-Magazine/Shabakeh_Magazine-1382-39-127.pdf)
 
 -   {{ArticleBox\|Shabakeh_Magazine-1382-39-129.pdf}}
 
