@@ -1,8 +1,6 @@
 # Zarnegar 
 
-NOTE: See also [Zarnegar (word
-processor)](https://en.wikipedia.org/wiki/Zarnegar_(word_processor)) Wikipedia
-page.
+> NOTE: See also [Zarnegar (word processor)](https://en.wikipedia.org/wiki/Zarnegar_(word_processor)) Wikipedia page.
 
 **Zarnegar** (Persian: , zarnegār, meaning *gold-depicting*) is a commercial,
 stand-alone [Persian](Persian_language)/[Arabic](Arabic_language) word processor
