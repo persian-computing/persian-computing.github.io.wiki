@@ -1,0 +1,1 @@
+Text is available under the **Creative Commons Attribution-ShareAlike License**; additional terms may apply.
