@@ -4,26 +4,15 @@ This page provides information about languages of Iran and area, mostly focus on
 
 [![](http://persian-computing.org/references/Mappery/Languages-of-Iran-Map.jpg)](http://www.mappery.com/map-of/Languages-of-Iran-Map)
 
-## Language Tags
-
-In computing, *Language Tags* are a mechanism to indicate the language of text
-or other items. Language tags are used widely on the Internet.
-
-For details of language tags, see the [Language tags in HTML and
-XML](https://www.w3.org/International/articles/language-tags/ ) document by W3C
-Internationalization Activity.
-
-## Tags for languages of Iran and area
 
 The following table lists language tags for languages of Iran and area.
 
-This table covers formal registry of the languages. For dialects, specially
-Eastern Farsic vs. Wstern Farsic, please see this
-[glottolog](http://glottolog.org/resource/languoid/id/fars1255) page.
-
 >   NOTE: This table is under development and not complete.
 
-| *Language (English)*                | *Region*    | *Tag*          | *Language Name in ***fa-IR** | CLDR                                                                 |
+>   NOTE: This table covers languages. For dialects, specially Eastern Farsic vs. Wstern Farsic, please see this
+[glottolog](http://glottolog.org/resource/languoid/id/fars1255) page.
+
+| *Language (English)*                | *Region*    | *Tag*          | *Language Name in `fa-IR`* | CLDR                                                                 |
 |-------------------------------------|-------------|----------------|------------------------------|----------------------------------------------------------------------|
 | **Persian**                         |             |                |                              |                                                                      |
 | Persian / Iranian Persian / Farsi   | Iran        | **fa** / fa-IR | فارسی                        | [fa](http://www.unicode.org/cldr/charts/latest/summary/fa.html)      |
@@ -37,7 +26,16 @@ Eastern Farsic vs. Wstern Farsic, please see this
 | **Mazandarani**                     |             |                |                              |                                                                      |
 | Mazandarani                         | Iran        | **mzn**        | مازندرانی                    | [mzn](http://www.unicode.org/cldr/charts/latest/summary/mzn.html)    |
 
-# See also
+## Language Tags
+
+In computing, *Language Tags* are a mechanism to indicate the language of text
+or other items. Language tags are [used widely on the Internet](https://tools.ietf.org/html/bcp47).
+
+For details of language tags, see the [Language tags in HTML and
+XML](https://www.w3.org/International/articles/language-tags/ ) document by W3C
+Internationalization Activity.
+
+## See also
 
 * [Languages of Iran](https://en.wikipedia.org/wiki/Languages_of_Iran) on Wikipedia.
 * [Ethnicities in Iran](https://en.wikipedia.org/wiki/Ethnicities_in_Iran) on Wikipedia.
