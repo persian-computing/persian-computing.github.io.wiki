@@ -1,4 +1,10 @@
-# Language Tags
+# Languages of Iran
+
+This page provides information about languages of Iran and area, mostly focus on living languages, to be useful for computing environments.
+
+[![](http://persian-computing.org/references/Mappery/Languages-of-Iran-Map.jpg)](http://www.mappery.com/map-of/Languages-of-Iran-Map)
+
+## Language Tags
 
 In computing, *Language Tags* are a mechanism to indicate the language of text
 or other items. Language tags are used widely on the Internet.
