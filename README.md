@@ -2,11 +2,14 @@
 
 ![[Persian Computing Logo](http://persian-computing.org/)](https://github.com/persian-computing/persian-computing.github.io/raw/master/community/images/Persian-Computing-Logo.png)
 
-## Articles
 
--   [History of Persian Desktop Publishing](History-of-Persian-Desktop-Publishing)
+## Articles and Projects
+
+-   [UDHR in Languages of Iran](UDHR-in-Languages-of-Iran)
 
 -   [Languages of Iran](Languages-of-Iran)
+
+-   [History of Persian Desktop Publishing](History-of-Persian-Desktop-Publishing)
 
 -   [Zarnegar](Zarnegar)
 
