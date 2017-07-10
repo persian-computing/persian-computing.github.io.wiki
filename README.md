@@ -2,9 +2,11 @@
 
 ![[Persian Computing Logo](http://persian-computing.org/)](https://github.com/persian-computing/persian-computing.github.io/raw/master/community/images/Persian-Computing-Logo.png)
 
-## Articles and Resources
+## Articles
 
 -   [History of Persian Desktop Publishing](History-of-Persian-Desktop-Publishing)
+
+-   [Languages of Iran](Languages of Iran)
 
 -   [Zarnegar](Zarnegar)
 
