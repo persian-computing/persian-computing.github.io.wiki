@@ -30,3 +30,11 @@ Eastern Farsic vs. Wstern Farsic, please see this
 | Central Kurdish                     | Iran        | ckb-IR         | کوردیی ناوەندی               | [ckb_IR](http://www.unicode.org/cldr/charts/latest/summary/ckb.html) |
 | **Mazandarani**                     |             |                |                              |                                                                      |
 | Mazandarani                         | Iran        | **mzn**        | مازندرانی                    | [mzn](http://www.unicode.org/cldr/charts/latest/summary/mzn.html)    |
+
+# See also
+
+* [Languages of Iran](https://en.wikipedia.org/wiki/Languages_of_Iran) on Wikipedia.
+* [Ethnicities in Iran](https://en.wikipedia.org/wiki/Ethnicities_in_Iran) on Wikipedia.
+* [Iranian Languages](https://en.wikipedia.org/wiki/Iranian_languages) on Wikipedia.
+* [Languages of Iran](https://www.britannica.com/place/Iran/Languages) on Encyclopædia Britannica.
+* [Languages of Iran Map](http://www.mappery.com/Languages-of-Iran-Map) on Mappery.
