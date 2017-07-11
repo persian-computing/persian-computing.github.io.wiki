@@ -11,10 +11,10 @@ The *UDHR in Unicode* project is to demonstrate the use of Unicode for a wide
 variety of languages, using the Universal Declaration of Human Rights (UDHR) as
 a representative text. [[Unicode](http://unicode.org/udhr/)]
 
-The *UDHR in Languages of Iran* has the goal to collect translations of UDHR in
-various Iranian languages, encoded in Unicode. The collection will be used to
-use by the community in demonstration purposes, as well as submitted to the
-*UDHR in Unicode* project for inclusion.
+The **UDHR in Languages of Iran** has the goal to collect translations of UDHR in
+various Iranian languages and other languages used in Iran and the area, all encoded
+in Unicode. The collection will be used to use by the community in demonstration purposes,
+as well as submitted to the *UDHR in Unicode* project for inclusion.
 
 See [Languages of Iran](Languages-of-Iran) for the list of languages of
 interest.
