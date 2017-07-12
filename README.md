@@ -1,8 +1,5 @@
 # [Persian Computing Wiki](http://persian-computing.org/wiki/)
 
-![[Persian Computing Logo](http://persian-computing.org/)](https://github.com/persian-computing/persian-computing.github.io/raw/master/community/images/Persian-Computing-Logo.png)
-
-
 ## Articles and Projects
 
 -   [UDHR in Languages of Iran](UDHR-in-Languages-of-Iran)
