@@ -7,13 +7,15 @@
 #### Iranian Standard Persian Keyboard
 
 Latest package for Iranian Standard keyboard layout ([ISIRI
-9147](http://behnam.esfahbod.info/standards/isiri-keyboard-9147.pdf)), supporing
-*Zero Width Non-Joiner* (ZWNJ, فاصله‌ی مجازی) mapped on Shift+Space.
+9147](http://behnam.esfahbod.info/standards/isiri-keyboard-9147.pdf)), supporting *Zero Width Non-Joiner* (ZWNJ, فاصله‌ی مجازی) mapped on Shift+Space.
+
+* [Iranian_Standard_Persian_Keyboard_(ISIRI_9147)_(Version_2.0).zip](https://github.com/persian-computing/persian-computing.github.io/blob/master/download/Iranian_Standard_Persian_Keyboard_(ISIRI_9147)_(Version_2.0).zip)
 
 #### Enhanced Microsoft Persian Keyboard
 
-Same as Microsoft Persian keyboard layout but also has *Zero Width Non-Joiner*
-(ZWNJ, فاصله‌ی مجازی) mapped on Shift+Space.
+Same as Microsoft Persian keyboard layout but also has *Zero Width Non-Joiner* (ZWNJ, فاصله‌ی مجازی) mapped on Shift+Space.
+
+* [Enhanced_Microsoft_Persian_Keyboard_(Version_2.0).zip](https://github.com/persian-computing/persian-computing.github.io/blob/master/download/Enhanced_Microsoft_Persian_Keyboard_(Version_2.0).zip)
 
 ### Persian Keyboard in Linux
 
