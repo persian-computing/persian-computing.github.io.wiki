@@ -23,12 +23,13 @@ Same as Microsoft Persian keyboard layout but also has *Zero Width Non-Joiner* (
 
 #### ISIRI 820: Character arrangement on keyboards of Persian typewriters
 
-* <http://std.isiri.org/std/820.htm> (Broken link)
+* Standard: <http://std.isiri.org/std/820.htm> (Broken link)
+* Layout: <https://commons.wikimedia.org/wiki/File:ISIRI_820_keyboard.jpg>
 
 #### ISIRI 2901: Keyboard layout for Farsi : Characters in Computer
 
-* <http://std.isiri.org/std/2901.htm> (Broken link)
+* Standard: <http://std.isiri.org/std/2901.htm> (Broken link)
 
 #### ISIRI 9147: Information technology – Layout of Persian letters and symbols on computer keyboards
 
-* <http://persian-computing.org/references/ISIRI/ISIRI-9147-Persian-Keyboard.pdf>
+* Standard: <http://persian-computing.org/references/ISIRI/ISIRI-9147-Persian-Keyboard.pdf>
