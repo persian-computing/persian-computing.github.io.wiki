@@ -4,7 +4,7 @@ We use the GitHub built-in Wiki system as the content manager for Wiki pages pub
 
 ## Tricks
 
-1. Because of how the GH Pages template engine works, to have a page title on the website we need to manually add one on top of every page. Just remember to start the page with a `# Some Title` line, and remember to never use the level-1 heading for in the rest of the article.
+1. Because of how the GH Pages template engine works, to have a page title on the website we need to manually add one on top of every page. Just remember to start the page with a `# Some Title` line, and remember to never use the level-1 heading for the rest of the article.
 
 2. Use the sidebar in the GH Wiki tab to find existing pages, or use the "New Page" button to create a new one: https://github.com/persian-computing/persian-computing.github.io/wiki
 
