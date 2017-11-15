@@ -3,57 +3,33 @@
 ## Articles and Projects
 
 -   [UDHR in Languages of Iran](UDHR-in-Languages-of-Iran)
-
 -   [Languages of Iran](Languages-of-Iran)
-
 -   [History of Persian Desktop Publishing](History-of-Persian-Desktop-Publishing)
-
 -   [Zarnegar](Zarnegar)
 
 ## Topics
 
 -   Persian support in Linux
-
 -   Persian support in Windows
-
 -   Persian support in OS X
-
 -   Persian support in the Internet
-
 -   Persian support in web applications
-
 -   Persian support in programming languages
-
 -   Persian [keyboard layouts](Keyboard)
-
 -   Persian fonts and typography
-
 -   Persian localization
-
 -   Iranian calendar
-
 -   Persian editors (in JavaScript or other languages)
-
 -   Persian TeX systems
-
 -   Persian [Dictionaries](Dictionaries)
-
 -   Persian spell-checkers
-
 -   Persian [digital libraries](Digital-Libraries)
-
 -   Persian [Computational Linguistics](Computational-Linguistics)
-
 -   Persian OCR systems
-
 -   Persian orthography
-
 -   Transcription\<-\>Perso-Arabic conversion
-
 -   Resources for learning Persian
-
 -   Right-to-Left User-Interface issues
-
 -   Bi-Directional Text Layout engines
 
 ----
@@ -66,7 +42,7 @@
     2.0).zip](http://persian-computing.org/download/Iranian_Standard_Persian_Keyboard_(ISIRI_9147)_(Version_2.0).zip)
 
     Latest package for Iranian Standard keyboard layout
-    ([http://behnam.esfahbod.info/standards/isiri-keyboard-9147.pdf ISIRI 9147]), supporing
+    ([http://persian-computing.org/references/ISIRI/ISIRI-9147.pdf ISIRI 9147]), supporting
     ''Zero Width Non-Joiner'' (ZWNJ, فاصله‌ی مجازی) mapped on Shift+Space.
 
 -   [Enhanced Microsoft Persian Keyboard (Version
