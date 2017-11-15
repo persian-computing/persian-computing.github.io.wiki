@@ -7,7 +7,7 @@
 #### Iranian Standard Persian Keyboard
 
 Latest package for Iranian Standard keyboard layout ([ISIRI
-9147](http://behnam.esfahbod.info/standards/isiri-keyboard-9147.pdf)), supporting *Zero Width Non-Joiner* (ZWNJ, فاصله‌ی مجازی) mapped on Shift+Space.
+9147](http://persian-computing.org/references/ISIRI/ISIRI-9147.pdf)), supporting *Zero Width Non-Joiner* (ZWNJ, فاصله‌ی مجازی) mapped on Shift+Space.
 
 * [Iranian Standard Persian Keyboard (ISIRI 9147) (Version 2.0).zip](https://github.com/persian-computing/persian-computing.github.io/raw/master/download/Iranian_Standard_Persian_Keyboard_(ISIRI_9147)_(Version_2.0).zip)
 
