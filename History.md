@@ -21,10 +21,13 @@ This page is a chronological history of Persian Computing.
 * 2000, **Persian Computing** and **FarsiWeb** mailing lists were formed. [[partial archives](https://www.mail-archive.com/persiancomputing@lists.sharif.edu/)] [[partial archives](https://www.mail-archive.com/farsiweb@lists.sharif.edu/)]
 * 2001-09-20, **Rial Sign** is proposed for encoding in Unicode, by Roozbeh Pournader of FarsiWeb Project. [[N2373](https://www.unicode.org/wg2/docs/n2373.pdf)]
 * 2003, **Sharif FarsiWeb, Inc.** started business. [[PC-Ref](http://persian-computing.org/references/Sharif-FarsiWeb-Inc/)]
+* 2003-12-18, **[ISIRI 6219](http://persian-computing.org/references/ISIRI/ISIRI-6219.html)** becomes the Iranian standard for encoding of Persian text in computers. (Unicode-based semantic/logical encoding.)
+* 2007-04-08, **[ISIRI 9147](http://persian-computing.org/references/ISIRI/ISIRI-9147.pdf)** becomes the Iranian standard for Persian keyboard layout in computers.
 * 2009, Persian Computing mailing list was moved to Google Groups.
 
 #### 2010's
 * 2013, Persian Computing Community introduces **[Persian Typography](https://groups.google.com/forum/#!forum/persian-typography) mailing list**.
+* 2014, Microsoft adds **Persian (Standard)** keyboard layout, implementing *ISIRI 9247*. [[behnam.es](http://zwnj.behnam.es/2014/02/microsoft-and-persian-keyboard-layouts.html)]
 * 2015, **Leila Typeface**, first functional handwriting-style Persian font, is released by *Reza Bakhtiarifard*. [[Behance](https://www.behance.net/gallery/25836625/Leila-Typeface)] [[PT](https://groups.google.com/forum/#!topic/persian-typography/rGa2bbPGcUg)]
 * 2017, **Arabic Type-Making in the Machine Age** book by *Titus Nemeth* is published. [[Brill](http://www.brill.com/products/book/arabic-type-making-machine-age)]
 * 2017, Persian keyboard is added to **Apple iOS**. [[BBC](http://www.bbc.com/news/technology-41355541)]
