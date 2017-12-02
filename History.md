@@ -9,7 +9,7 @@ This page is a chronological history of Persian Computing.
 * (TBD.)
 
 #### 1980's
-* (TBD.)
+* 1982, *[DecoType](https://www.decotype.com/)* starts working on **Advanced Composition Engine (ACE)**.
 
 #### 1990's
 * 1991, **Zarnegar** (first version) was released for DOS. [[WP](https://en.wikipedia.org/wiki/Zarnegar_(word_processor))]
@@ -25,7 +25,7 @@ This page is a chronological history of Persian Computing.
 * 2017, **Arabic Type-Making in the Machine Age** book by *Titus Nemeth* is published. [[Brill](http://www.brill.com/products/book/arabic-type-making-machine-age)]
 * 2017, Persian keyboard is added to **Apple iOS**. [[BBC](http://www.bbc.com/news/technology-41355541)]
 * 2017, Apple introduces **San Francisco Arabic**, a new Perso-Arabic system/UI font for macOS, iOS, etc. [[Apple-Forum](https://discussions.apple.com/thread/8075820?start=0&tstart=0)]
-* 2017, **Kanun**, first Perso-Arabic chromatic font was released by *Kourosh Beigpour*. [[G+](https://plus.google.com/+KouroshBeigpour/posts/ch3KQkkWzej)]
+* 2017, **Kanun**, first Perso-Arabic chromatic font was released by *Kourosh Beigpour*. [[G+](https://plus.google.com/+KouroshBeigpour/posts/ch3KQkkWzej)] [[Granshan](http://www.granshan.com/competition-2017-winners)]
 
 
 ## Other Resources
