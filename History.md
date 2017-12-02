@@ -17,7 +17,9 @@ This page is a chronological history of Persian Computing.
 #### 2000's
 * 2000, **Zarnegar for Windows**. [[WP](https://en.wikipedia.org/wiki/Zarnegar_(word_processor))]
 * 2000, **FarsiWeb Project** started at Sharif University of Technology. [[PC-Ref](http://persian-computing.org/references/FarsiWeb-Project/)]
+* 2000, **Persian Computing** and **FarsiWeb** mailing lists were formed. [[partial archives](https://www.mail-archive.com/persiancomputing@lists.sharif.edu/)] [[partial archives](https://www.mail-archive.com/farsiweb@lists.sharif.edu/)]
 * 2003, **Sharif FarsiWeb, Inc.** started business. [[PC-Ref](http://persian-computing.org/references/Sharif-FarsiWeb-Inc/)]
+* 2009, Persian Computing mailing list was moved to Google Groups.
 
 #### 2010's
 * 2013, Persian Computing Community introduces **[Persian Typography](https://groups.google.com/forum/#!forum/persian-typography) mailing list**.
