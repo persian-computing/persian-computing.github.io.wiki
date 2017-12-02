@@ -23,7 +23,8 @@ This page is a chronological history of Persian Computing.
 * 2013, Persian Computing Community introduces **[Persian Typography](https://groups.google.com/forum/#!forum/persian-typography) mailing list**.
 * 2015, **Leila Typeface**, first functional handwriting-style Persian font, is released by *Reza Bakhtiarifard*. [[Behance](https://www.behance.net/gallery/25836625/Leila-Typeface)] [[PT](https://groups.google.com/forum/#!topic/persian-typography/rGa2bbPGcUg)]
 * 2017, **Arabic Type-Making in the Machine Age** book by *Titus Nemeth* is published. [[Brill](http://www.brill.com/products/book/arabic-type-making-machine-age)]
-* 2017, Apple adds Persian keyboard to iOS. [[BBC](http://www.bbc.com/news/technology-41355541)]
+* 2017, Persian keyboard is added to **Apple iOS**. [[BBC](http://www.bbc.com/news/technology-41355541)]
+* 2017, **Apple** introduces new Perso-Arabic system font (San Francisco Arabic) for macOS and iOS. [[Apple-Forum](https://discussions.apple.com/thread/8075820?start=0&tstart=0)]
 
 ## Other Resources
 * [History of Persian Desktop Publishing](http://persian-computing.org/wiki/History-of-Persian-Desktop-Publishing)
