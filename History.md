@@ -25,11 +25,13 @@ This page is a chronological history of Persian Computing.
 * 2007-04-08, **ISIRI 9147** becomes the Iranian standard for Persian keyboard layout in computers. [[standard](http://persian-computing.org/references/ISIRI/ISIRI-9147.pdf)]
 * 2008-06-11, *Ehsan Akhgari* publishes an implementation of [ISIRI 9147] for Windows, supporting ZWNJ on "Shift+Space" position. [[ehsanakhgari.org](https://ehsanakhgari.org/article/miscellaneous/2008-06-11/standard-persian-keyboard-for-windows)]
 * 2009, Persian Computing mailing list was moved to Google Groups.
+* 2009, **Google** adds **Persian Transliteration** web app. [[google.com](https://www.google.com/intl/fa/inputtools/try/)] [[PC](https://groups.google.com/forum/#!topic/persian-computing/a-h93wvBgyk)]
 * 2009-06-30, First official version of **Persian Firefox** is released by Mozilla. [[mozilla.org](https://website-archive.mozilla.org/www.mozilla.org/firefox_releasenotes/en-US/firefox/3.5/releasenotes/)]
 
 #### 2010's
 * 2011-08-10, *Behnam Esfahbod* publishes two keyboard layouts for Windows, *ISIRI 9147* and *Enhanced Microsoft Persian* layout, supporting ZWNJ on *Shift-Space* position. [[PC](https://groups.google.com/forum/#!topic/persian-computing/m9UvMNbFE7A)]
 * 2013, Persian Computing Community introduces **Persian Typography mailing list**. [[PT](https://groups.google.com/forum/#!forum/persian-typography)]
+* 2013, **IranNastaliq** font is released. [[yjc.ir](http://www.yjc.ir/fa/news/4555441/%D8%A2%D8%AE%D8%B1%D9%8A%D9%86-%D9%86%D8%B3%D8%AE%D9%87-%D9%81%D9%88%D9%86%D8%AA-%D9%86%D8%B3%D8%AA%D8%B9%D9%84%D9%8A%D9%82-%D8%AF%D8%A7%D9%86%D9%84%D9%88%D8%AF)]
 * 2014, **Microsoft** adds **Persian (Standard)** keyboard layout, implementing *ISIRI 9247*. [[behnam.es](http://zwnj.behnam.es/2014/02/microsoft-and-persian-keyboard-layouts.html)] [[PC](https://groups.google.com/forum/#!topic/persian-computing/wcIAsWQ76wk)]
 * 2015, **Leila Typeface**, first functional handwriting-style Persian font, is released by *Reza Bakhtiarifard*. [[Behance](https://www.behance.net/gallery/25836625/Leila-Typeface)] [[PT](https://groups.google.com/forum/#!topic/persian-typography/rGa2bbPGcUg)]
 * 2017-07-05, **Persian Computing** website is moved to GitHub. [[PC](https://groups.google.com/forum/#!topic/persian-computing/OSKSPeNakfc)]
