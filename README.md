@@ -2,9 +2,10 @@
 
 ## Articles and Projects
 
+-   [History of Persian Computing](History)
+    -   [History of Persian Desktop Publishing](History-of-Persian-Desktop-Publishing)
 -   [UDHR in Languages of Iran](UDHR-in-Languages-of-Iran)
--   [Languages of Iran](Languages-of-Iran)
--   [History of Persian Desktop Publishing](History-of-Persian-Desktop-Publishing)
+    -   [Languages of Iran](Languages-of-Iran)
 -   [Zarnegar](Zarnegar)
 
 ## Topics
