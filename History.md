@@ -6,18 +6,22 @@ This page is a chronological history of Persian Computing.
 * (TBD.)
 
 #### 1970's
-* (TBD.)
+* 1973-01-11, **[ISIRI 820](http://persian-computing.org/references/ISIRI/ISIRI-820.html)** becomes the Iranian standard for Persian keyboard layout on typewriters.
 
 #### 1980's
 * 1982, *[DecoType](https://www.decotype.com/)* starts working on **Advanced Composition Engine (ACE)**.
+* 1988-07-05, **[ISIRI 2900](http://persian-computing.org/references/ISIRI/ISIRI-2900.html)** becomes the Iranian standard for encoding of Persian in computers.
+* 1988-07-05, **[ISIRI 2901](http://persian-computing.org/references/ISIRI/ISIRI-2901.html)** becomes the Iranian standard for Persian keyboard layout in computers.
 
 #### 1990's
 * 1991, **Zarnegar** (first version) was released for DOS. [[WP](https://en.wikipedia.org/wiki/Zarnegar_(word_processor))]
+* 1994-08-29, **[ISIRI 2901](http://persian-computing.org/references/ISIRI/ISIRI-2901.html)** is updated to incorporate new encoding by *ISIRI 3342*.
 
 #### 2000's
 * 2000, **Zarnegar for Windows**. [[WP](https://en.wikipedia.org/wiki/Zarnegar_(word_processor))]
 * 2000, **FarsiWeb Project** started at Sharif University of Technology. [[PC-Ref](http://persian-computing.org/references/FarsiWeb-Project/)]
 * 2000, **Persian Computing** and **FarsiWeb** mailing lists were formed. [[partial archives](https://www.mail-archive.com/persiancomputing@lists.sharif.edu/)] [[partial archives](https://www.mail-archive.com/farsiweb@lists.sharif.edu/)]
+* 2001-09-20, **Rial Sign** is proposed for encoding in Unicode, by Roozbeh Pournader of FarsiWeb Project. [[N2373](https://www.unicode.org/wg2/docs/n2373.pdf)]
 * 2003, **Sharif FarsiWeb, Inc.** started business. [[PC-Ref](http://persian-computing.org/references/Sharif-FarsiWeb-Inc/)]
 * 2009, Persian Computing mailing list was moved to Google Groups.
 
