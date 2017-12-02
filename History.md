@@ -9,11 +9,15 @@ This page is a chronological history of Persian Computing.
 * 1982, *DecoType* starts working on **Advanced Composition Engine (ACE)**.
 * 1988-07-05, **ISIRI 2900** becomes the Iranian standard for encoding of Persian in computers. (ASCII-based 8-bit shape-based/visual encoding.) [[standard](http://persian-computing.org/references/ISIRI/ISIRI-2900.html)]
 * 1988-07-05, **ISIRI 2901** becomes the Iranian standard for Persian keyboard layout in computers. [[standard](http://persian-computing.org/references/ISIRI/ISIRI-2901.html)]
+* 198x, **PE2**, a DOS-based Persian-enabled text editor is developed by *National Iranian Oil Company* and used widely by corporations and typesetters. [[screenshot](http://persian-computing.org/references/DOS-Apps/PE2.png)]
+* 198x or 199x, **Sharp Word Processor** (واژه‌پرداز شارپ) is developed by Madiran. [[screenshot](http://persian-computing.org/references/DOS-Apps/WORD.png)]
 
 #### 1990's
 * 1991, **Zarnegar** (first version) was released for DOS. [[WP](https://en.wikipedia.org/wiki/Zarnegar_(word_processor))]
+* 1992-07, **Dictionary search program (`dic.exe`)**, an English-to-Persian dictionary DOS-based application is released by *Virayeshgar Co. Ltd. [[screenshot](http://persian-computing.org/references/DOS-Apps/DIC.png)]
 * 1992-12-06, **ISIRI 3342** becomes the Iranian standard for encoding of Persian text in computers. (ASCII-based 8-bit semantic/logical encoding.) [[standard](http://persian-computing.org/references/ISIRI/ISIRI-3342.html)]
 * 1994-08-29, **ISIRI 2901** is updated to incorporate new encoding by *ISIRI 3342*. [[standard](http://persian-computing.org/references/ISIRI/ISIRI-2901.html)]
+* 199x, Various Persian versions of Windows 3.1x (and Windows NT 3.1) released in Iran, each having their own 8-bit (and possibly Unicode-based 16-bit) encoding.
 
 #### 2000's
 * 2000, **Zarnegar for Windows**. [[WP](https://en.wikipedia.org/wiki/Zarnegar_(word_processor))]
