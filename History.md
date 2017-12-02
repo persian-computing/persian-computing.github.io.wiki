@@ -2,19 +2,17 @@ This page is a chronological history of Persian Computing.
 
 ## Chronology
 
-#### 1960's
-* (TBD.)
-
 #### 1970's
 * 1973-01-11, **[ISIRI 820](http://persian-computing.org/references/ISIRI/ISIRI-820.html)** becomes the Iranian standard for Persian keyboard layout on typewriters.
 
 #### 1980's
 * 1982, *[DecoType](https://www.decotype.com/)* starts working on **Advanced Composition Engine (ACE)**.
-* 1988-07-05, **[ISIRI 2900](http://persian-computing.org/references/ISIRI/ISIRI-2900.html)** becomes the Iranian standard for encoding of Persian in computers.
+* 1988-07-05, **[ISIRI 2900](http://persian-computing.org/references/ISIRI/ISIRI-2900.html)** becomes the Iranian standard for encoding of Persian in computers. (ASCII-based 8-bit shape-based/visual encoding.)
 * 1988-07-05, **[ISIRI 2901](http://persian-computing.org/references/ISIRI/ISIRI-2901.html)** becomes the Iranian standard for Persian keyboard layout in computers.
 
 #### 1990's
 * 1991, **Zarnegar** (first version) was released for DOS. [[WP](https://en.wikipedia.org/wiki/Zarnegar_(word_processor))]
+* 1992-12-06, **[ISIRI 3342](http://persian-computing.org/references/ISIRI/ISIRI-3342.html)** becomes the Iranian standard for encoding of Persian text in computers. (ASCII-based 8-bit semantic/logical encoding.)
 * 1994-08-29, **[ISIRI 2901](http://persian-computing.org/references/ISIRI/ISIRI-2901.html)** is updated to incorporate new encoding by *ISIRI 3342*.
 
 #### 2000's
