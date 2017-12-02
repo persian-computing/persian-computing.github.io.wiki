@@ -25,6 +25,7 @@ This page is a chronological history of Persian Computing.
 * 2007-04-08, **ISIRI 9147** becomes the Iranian standard for Persian keyboard layout in computers. [[standard](http://persian-computing.org/references/ISIRI/ISIRI-9147.pdf)]
 * 2008-06-11, *Ehsan Akhgari* publishes an implementation of [ISIRI 9147] for Windows, supporting ZWNJ on "Shift+Space" position. [[ehsanakhgari.org](https://ehsanakhgari.org/article/miscellaneous/2008-06-11/standard-persian-keyboard-for-windows)]
 * 2009, Persian Computing mailing list was moved to Google Groups.
+* 2009-06-30, First official version of **Persian Firefox** is released by Mozilla. [[mozilla.org](https://website-archive.mozilla.org/www.mozilla.org/firefox_releasenotes/en-US/firefox/3.5/releasenotes/)]
 
 #### 2010's
 * 2011-08-10, *Behnam Esfahbod* publishes two keyboard layouts for Windows, *ISIRI 9147* and *Enhanced Microsoft Persian* layout, supporting ZWNJ on *Shift-Space* position. [[PC](https://groups.google.com/forum/#!topic/persian-computing/m9UvMNbFE7A)]
