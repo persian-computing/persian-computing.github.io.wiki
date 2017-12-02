@@ -11,6 +11,7 @@ This page is a chronological history of Persian Computing.
 * 1988-07-05, **ISIRI 2901** becomes the Iranian standard for Persian keyboard layout in computers. [[standard](http://persian-computing.org/references/ISIRI/ISIRI-2901.html)]
 * 198x, **PE2**, a DOS-based Persian-enabled text editor is developed by *National Iranian Oil Company* and used widely by corporations and typesetters. [[screenshot](http://persian-computing.org/references/DOS-Apps/PE2.png)]
 * 198x or 199x, **Sharp Word Processor** (واژه‌پرداز شارپ) is developed by Madiran. [[screenshot](http://persian-computing.org/references/DOS-Apps/WORD.png)]
+* 198x or 199x, **Iran System encoding** is developed by Iran System Co. and is widely used by the public. [[WP](https://en.wikipedia.org/wiki/Iran_System_encoding)]
 
 #### 1990's
 * 1991, **Zarnegar** (first version) was released for DOS. [[WP](https://en.wikipedia.org/wiki/Zarnegar_(word_processor))]
