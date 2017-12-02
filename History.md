@@ -16,7 +16,7 @@ This page is a chronological history of Persian Computing.
 #### 1990's
 * 1991, **Zarnegar** (first version) was released for DOS. [[WP](https://en.wikipedia.org/wiki/Zarnegar_(word_processor))]
 * 1992-07, **Dictionary search program (`dic.exe`)**, an English-to-Persian dictionary DOS-based application is released by *Virayeshgar Co. Ltd. [[screenshot](http://persian-computing.org/references/DOS-Apps/DIC.png)]
-* 1992-12-06, **ISIRI 3342** becomes the Iranian standard for encoding of Persian text in computers. (ASCII-based 8-bit semantic/logical encoding.) [[standard](http://persian-computing.org/references/ISIRI/ISIRI-3342.html)]
+* 1992-12-06, **ISIRI 3342** becomes the Iranian standard for encoding of Persian text in computers. (ASCII-based 8-bit semantic/logical encoding.) [[standard](http://persian-computing.org/references/ISIRI/ISIRI-3342.html)] The standard introduces PSP (*Pseudo Space* or *فاصله مجازی*) as `0xA1` and PCN (*Pseudo Connection* or *اتصال مجازی*) as `0xA2`, which later become ZWNJ (U+200C ZERO WIDTH NON-JOINER) and ZWJ (U+200D ZERO WIDTH JOINER) in the Unicode Standard.
 * 1994-08-29, **ISIRI 2901** is updated to incorporate new encoding by *ISIRI 3342*. [[standard](http://persian-computing.org/references/ISIRI/ISIRI-2901.html)]
 * 199x, Various Persian versions of Windows 3.1x (and Windows NT 3.1) released in Iran, each having their own 8-bit (and possibly Unicode-based 16-bit) encoding.
 
