@@ -29,7 +29,7 @@ This page is a chronological history of Persian Computing.
 #### 2010's
 * 2011-08-10, *Behnam Esfahbod* publishes two keyboard layouts for Windows, *ISIRI 9147* and *Enhanced Microsoft Persian* layout, supporting ZWNJ on *Shift-Space* position. [[PC](https://groups.google.com/forum/#!topic/persian-computing/m9UvMNbFE7A)]
 * 2013, Persian Computing Community introduces **Persian Typography mailing list**. [[PT](https://groups.google.com/forum/#!forum/persian-typography)]
-* 2014, **Microsoft** adds **Persian (Standard)** keyboard layout, implementing *ISIRI 9247*. [[behnam.es](http://zwnj.behnam.es/2014/02/microsoft-and-persian-keyboard-layouts.html)]
+* 2014, **Microsoft** adds **Persian (Standard)** keyboard layout, implementing *ISIRI 9247*. [[behnam.es](http://zwnj.behnam.es/2014/02/microsoft-and-persian-keyboard-layouts.html)] [[PC](https://groups.google.com/forum/#!topic/persian-computing/wcIAsWQ76wk)]
 * 2015, **Leila Typeface**, first functional handwriting-style Persian font, is released by *Reza Bakhtiarifard*. [[Behance](https://www.behance.net/gallery/25836625/Leila-Typeface)] [[PT](https://groups.google.com/forum/#!topic/persian-typography/rGa2bbPGcUg)]
 * 2017-07-05, **Persian Computing** website is moved to GitHub. [[PC](https://groups.google.com/forum/#!topic/persian-computing/OSKSPeNakfc)]
 * 2017, **Arabic Type-Making in the Machine Age** book by *Titus Nemeth* is published. [[Brill](http://www.brill.com/products/book/arabic-type-making-machine-age)]
@@ -40,3 +40,8 @@ This page is a chronological history of Persian Computing.
 
 ## Other Resources
 * [History of Persian Desktop Publishing](http://persian-computing.org/wiki/History-of-Persian-Desktop-Publishing)
+* [Persian Unicode Fonts and Keyboard for Mac X](http://sartre2.byu.edu/persian/persianword/mac.html)
+* [Perso-Arabic in Latin transliteration - For Win2000 and WinXP  and Vista](http://sartre2.byu.edu/persian/persianword/ALAKeyboardEnable.html)
+* [Type and Export Persian Comments with Adobe Reader and PDF Comment Extractor](http://sartre2.byu.edu/persian/persianword/ExportPersianCommentsPDF.html)
+* [Three problems in Persian](http://sartre2.byu.edu/persian/persianword/PersianKAndY.html)
+* [کتاب فارسی اول دبستان](http://sartre2.byu.edu/persian/persianword/b.htm)
