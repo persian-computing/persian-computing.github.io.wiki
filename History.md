@@ -22,10 +22,12 @@ This page is a chronological history of Persian Computing.
 * 2001-09-20, **Rial Sign** is proposed for encoding in Unicode, by Roozbeh Pournader of FarsiWeb Project. [[N2373](https://www.unicode.org/wg2/docs/n2373.pdf)]
 * 2003, **Sharif FarsiWeb, Inc.** started business. [[PC-Ref](http://persian-computing.org/references/Sharif-FarsiWeb-Inc/)]
 * 2003-12-18, **ISIRI 6219** becomes the Iranian standard for encoding of Persian text in computers. (Unicode-based semantic/logical encoding.) [[standard](http://persian-computing.org/references/ISIRI/ISIRI-6219.html)]
-* 2007-04-08, **ISIRI 9147** becomes the Iranian standard for Persian keyboard layout in computers.
-* 2009, Persian Computing mailing list was moved to Google Groups. [[standard](http://persian-computing.org/references/ISIRI/ISIRI-9147.pdf)]
+* 2007-04-08, **ISIRI 9147** becomes the Iranian standard for Persian keyboard layout in computers. [[standard](http://persian-computing.org/references/ISIRI/ISIRI-9147.pdf)]
+* 2008-06-11, *Ehsan Akhgari* publishes an implementation of [ISIRI 9147] for Windows, supporting ZWNJ on "Shift+Space" position. [[ehsanakhgari.org](https://ehsanakhgari.org/article/miscellaneous/2008-06-11/standard-persian-keyboard-for-windows)]
+* 2009, Persian Computing mailing list was moved to Google Groups.
 
 #### 2010's
+* 2011-08-10, *Behnam Esfahbod* publishes two keyboard layouts for Windows, *ISIRI 9147* and *Enhanced Microsoft Persian* layout, supporting ZWNJ on *Shift-Space* position. [[PC](https://groups.google.com/forum/#!topic/persian-computing/m9UvMNbFE7A)]
 * 2013, Persian Computing Community introduces **Persian Typography mailing list**. [[PT](https://groups.google.com/forum/#!forum/persian-typography)]
 * 2014, **Microsoft** adds **Persian (Standard)** keyboard layout, implementing *ISIRI 9247*. [[behnam.es](http://zwnj.behnam.es/2014/02/microsoft-and-persian-keyboard-layouts.html)]
 * 2015, **Leila Typeface**, first functional handwriting-style Persian font, is released by *Reza Bakhtiarifard*. [[Behance](https://www.behance.net/gallery/25836625/Leila-Typeface)] [[PT](https://groups.google.com/forum/#!topic/persian-typography/rGa2bbPGcUg)]
