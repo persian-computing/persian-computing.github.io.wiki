@@ -24,7 +24,7 @@ This page is a chronological history of Persian Computing.
 
 #### 1990's
 
-* 1991, **Zarnegar** (first version) was released for DOS. [[WP](https://en.wikipedia.org/wiki/Zarnegar_(word_processor))]
+* 1991, **Zarnegar** (first version) was released for DOS. [[Zarnegar](Zarnegar)] [[WP](https://en.wikipedia.org/wiki/Zarnegar_(word_processor))]
 
 * 1992-07, **Dictionary search program (`dic.exe`)**, an English-to-Persian dictionary DOS-based application is released by *Virayeshgar Co. Ltd. [[screenshot](http://persian-computing.org/references/DOS-Apps/DIC.png)]
 
@@ -36,7 +36,7 @@ This page is a chronological history of Persian Computing.
 
 #### 2000's
 
-* 2000, **Zarnegar for Windows**. [[WP](https://en.wikipedia.org/wiki/Zarnegar_(word_processor))]
+* 2000, **Zarnegar for Windows**. [[Zarnegar](Zarnegar)] [[WP](https://en.wikipedia.org/wiki/Zarnegar_(word_processor))]
 
 * 2000, **FarsiWeb Project** started at Sharif University of Technology. [[PC-Ref](http://persian-computing.org/references/FarsiWeb-Project/)]
 
