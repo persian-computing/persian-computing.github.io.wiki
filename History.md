@@ -5,48 +5,80 @@ This page is a chronological history of Persian Computing.
 ## Chronology
 
 #### 1970's
+
 * 1973-01-11, **ISIRI 820** becomes the Iranian standard for Persian keyboard layout on typewriters. [[standard](http://persian-computing.org/references/ISIRI/ISIRI-820.html)]
 
 #### 1980's
+
 * 1982, *DecoType* starts working on **Advanced Composition Engine (ACE)**.
+
 * 1988-07-05, **ISIRI 2900** becomes the Iranian standard for encoding of Persian in computers. (ASCII-based 8-bit shape-based/visual encoding.) [[standard](http://persian-computing.org/references/ISIRI/ISIRI-2900.html)]
+
 * 1988-07-05, **ISIRI 2901** becomes the Iranian standard for Persian keyboard layout in computers. [[standard](http://persian-computing.org/references/ISIRI/ISIRI-2901.html)]
+
 * 198x, **PE2**, a DOS-based Persian-enabled text editor is developed by *National Iranian Oil Company* and used widely by corporations and typesetters. [[screenshot](http://persian-computing.org/references/DOS-Apps/PE2.png)]
+
 * 198x or 199x, **Sharp Word Processor** (واژه‌پرداز شارپ) is developed by Madiran. [[screenshot](http://persian-computing.org/references/DOS-Apps/WORD.png)]
+
 * 198x or 199x, **Iran System encoding** is developed by Iran System Co. and is widely used by the public. [[WP](https://en.wikipedia.org/wiki/Iran_System_encoding)]
 
 #### 1990's
+
 * 1991, **Zarnegar** (first version) was released for DOS. [[WP](https://en.wikipedia.org/wiki/Zarnegar_(word_processor))]
+
 * 1992-07, **Dictionary search program (`dic.exe`)**, an English-to-Persian dictionary DOS-based application is released by *Virayeshgar Co. Ltd. [[screenshot](http://persian-computing.org/references/DOS-Apps/DIC.png)]
+
 * 1992-12-06, **ISIRI 3342** becomes the Iranian standard for encoding of Persian text in computers. (ASCII-based 8-bit semantic/logical encoding.) [[standard](http://persian-computing.org/references/ISIRI/ISIRI-3342.html)] The standard introduces PSP (*Pseudo Space* or *فاصله مجازی*) as `0xA1` and PCN (*Pseudo Connection* or *اتصال مجازی*) as `0xA2`, which later become ZWNJ (U+200C ZERO WIDTH NON-JOINER) and ZWJ (U+200D ZERO WIDTH JOINER) in the Unicode Standard.
+
 * 1994-08-29, **ISIRI 2901** is updated to incorporate new encoding by *ISIRI 3342*. [[standard](http://persian-computing.org/references/ISIRI/ISIRI-2901.html)]
+
 * 199x, Various Persian versions of Windows 3.1x (and Windows NT 3.1) released in Iran, each having their own 8-bit (and possibly Unicode-based 16-bit) encoding.
 
 #### 2000's
+
 * 2000, **Zarnegar for Windows**. [[WP](https://en.wikipedia.org/wiki/Zarnegar_(word_processor))]
+
 * 2000, **FarsiWeb Project** started at Sharif University of Technology. [[PC-Ref](http://persian-computing.org/references/FarsiWeb-Project/)]
+
 * 2000, **Persian Computing** and **FarsiWeb** mailing lists were formed. [[partial archives](https://www.mail-archive.com/persiancomputing@lists.sharif.edu/)] [[partial archives](https://www.mail-archive.com/farsiweb@lists.sharif.edu/)]
+
 * 2001-09-20, **Rial Sign** is proposed for encoding in Unicode, by Roozbeh Pournader of FarsiWeb Project. [[N2373](https://www.unicode.org/wg2/docs/n2373.pdf)]
+
 * 2003, **Sharif FarsiWeb, Inc.** started business. [[PC-Ref](http://persian-computing.org/references/Sharif-FarsiWeb-Inc/)]
+
 * 2003-12-18, **ISIRI 6219** becomes the Iranian standard for encoding of Persian text in computers. (Unicode-based semantic/logical encoding.) [[standard](http://persian-computing.org/references/ISIRI/ISIRI-6219.html)]
+
 * 2007-04-08, **ISIRI 9147** becomes the Iranian standard for Persian keyboard layout in computers. [[standard](http://persian-computing.org/references/ISIRI/ISIRI-9147.pdf)]
+
 * 2008-06-11, *Ehsan Akhgari* publishes an implementation of [ISIRI 9147] for Windows, supporting ZWNJ on "Shift+Space" position. [[ehsanakhgari.org](https://ehsanakhgari.org/article/miscellaneous/2008-06-11/standard-persian-keyboard-for-windows)]
+
 * 2009, Persian Computing mailing list was moved to Google Groups.
+
 * 2009, **Google** adds **Persian Transliteration** web app. [[google.com](https://www.google.com/intl/fa/inputtools/try/)] [[PC](https://groups.google.com/forum/#!topic/persian-computing/a-h93wvBgyk)]
+
 * 2009-06-30, First official version of **Persian Firefox** is released by Mozilla. [[mozilla.org](https://website-archive.mozilla.org/www.mozilla.org/firefox_releasenotes/en-US/firefox/3.5/releasenotes/)]
 
 #### 2010's
-* 2011-08-10, *Behnam Esfahbod* publishes two keyboard layouts for Windows, *ISIRI 9147* and *Enhanced Microsoft Persian* layout, supporting ZWNJ on *Shift-Space* position. [[PC](https://groups.google.com/forum/#!topic/persian-computing/m9UvMNbFE7A)]
-* 2013, Persian Computing Community introduces **Persian Typography mailing list**. [[PT](https://groups.google.com/forum/#!forum/persian-typography)]
-* 2013, **IranNastaliq** font is released. [[yjc.ir](http://www.yjc.ir/fa/news/4555441/%D8%A2%D8%AE%D8%B1%D9%8A%D9%86-%D9%86%D8%B3%D8%AE%D9%87-%D9%81%D9%88%D9%86%D8%AA-%D9%86%D8%B3%D8%AA%D8%B9%D9%84%D9%8A%D9%82-%D8%AF%D8%A7%D9%86%D9%84%D9%88%D8%AF)]
-* 2014, **Microsoft** adds **Persian (Standard)** keyboard layout, implementing *ISIRI 9247*. [[behnam.es](http://zwnj.behnam.es/2014/02/microsoft-and-persian-keyboard-layouts.html)] [[PC](https://groups.google.com/forum/#!topic/persian-computing/wcIAsWQ76wk)]
-* 2015, **Leila Typeface**, first functional handwriting-style Persian font, is released by *Reza Bakhtiarifard*. [[Behance](https://www.behance.net/gallery/25836625/Leila-Typeface)] [[PT](https://groups.google.com/forum/#!topic/persian-typography/rGa2bbPGcUg)]
-* 2017-07-05, **Persian Computing** website is moved to GitHub. [[PC](https://groups.google.com/forum/#!topic/persian-computing/OSKSPeNakfc)]
-* 2017, **Arabic Type-Making in the Machine Age** book by *Titus Nemeth* is published. [[Brill](http://www.brill.com/products/book/arabic-type-making-machine-age)]
-* 2017, Persian keyboard is added to **Apple iOS**. [[BBC](http://www.bbc.com/news/technology-41355541)]
-* 2017, **Apple** introduces **San Francisco Arabic**, a new Perso-Arabic system/UI font for macOS, iOS, etc. [[Apple-Forum](https://discussions.apple.com/thread/8075820?start=0&tstart=0)]
-* 2017, **Kanun**, first Perso-Arabic chromatic font was released by *Kourosh Beigpour*. [[G+](https://plus.google.com/+KouroshBeigpour/posts/ch3KQkkWzej)] [[Granshan](http://www.granshan.com/competition-2017-winners)]
 
+* 2011-08-10, *Behnam Esfahbod* publishes two keyboard layouts for Windows, *ISIRI 9147* and *Enhanced Microsoft Persian* layout, supporting ZWNJ on *Shift-Space* position. [[PC](https://groups.google.com/forum/#!topic/persian-computing/m9UvMNbFE7A)]
+
+* 2013, Persian Computing Community introduces **Persian Typography mailing list**. [[PT](https://groups.google.com/forum/#!forum/persian-typography)]
+
+* 2013, **IranNastaliq** font is released. [[yjc.ir](http://www.yjc.ir/fa/news/4555441/%D8%A2%D8%AE%D8%B1%D9%8A%D9%86-%D9%86%D8%B3%D8%AE%D9%87-%D9%81%D9%88%D9%86%D8%AA-%D9%86%D8%B3%D8%AA%D8%B9%D9%84%D9%8A%D9%82-%D8%AF%D8%A7%D9%86%D9%84%D9%88%D8%AF)]
+
+* 2014, **Microsoft** adds **Persian (Standard)** keyboard layout, implementing *ISIRI 9247*. [[behnam.es](http://zwnj.behnam.es/2014/02/microsoft-and-persian-keyboard-layouts.html)] [[PC](https://groups.google.com/forum/#!topic/persian-computing/wcIAsWQ76wk)]
+
+* 2015, **Leila Typeface**, first functional handwriting-style Persian font, is released by *Reza Bakhtiarifard*. [[Behance](https://www.behance.net/gallery/25836625/Leila-Typeface)] [[PT](https://groups.google.com/forum/#!topic/persian-typography/rGa2bbPGcUg)]
+
+* 2017-07-05, **Persian Computing** website is moved to GitHub. [[PC](https://groups.google.com/forum/#!topic/persian-computing/OSKSPeNakfc)]
+
+* 2017, **Arabic Type-Making in the Machine Age** book by *Titus Nemeth* is published. [[Brill](http://www.brill.com/products/book/arabic-type-making-machine-age)]
+
+* 2017, Persian keyboard is added to **Apple iOS**. [[BBC](http://www.bbc.com/news/technology-41355541)]
+
+* 2017, **Apple** introduces **San Francisco Arabic**, a new Perso-Arabic system/UI font for macOS, iOS, etc. [[Apple-Forum](https://discussions.apple.com/thread/8075820?start=0&tstart=0)]
+
+* 2017, **Kanun**, first Perso-Arabic chromatic font was released by *Kourosh Beigpour*. [[G+](https://plus.google.com/+KouroshBeigpour/posts/ch3KQkkWzej)] [[Granshan](http://www.granshan.com/competition-2017-winners)]
 
 ## Other Resources
 * [History of Persian Desktop Publishing](http://persian-computing.org/wiki/History-of-Persian-Desktop-Publishing)
