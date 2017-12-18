@@ -49,9 +49,9 @@ This page is a chronological history of Persian Computing.
 * 2000-04-22, **Persian Digital Library**, goes online with a collection of Hafez poems, encoded in Unicode. A few months later,  Ahmad Shamlou's selected poems are added to the collection. [archive.org [homepage](https://web.archive.org/web/20000816230950/http://digilib.sharif.ac.ir/),
  [news](https://web.archive.org/web/20000824121318/http://digilib.sharif.ac.ir:80/news.php)]
 
-* 2001, **Persopedia**, an online resource for Persian poetry goes online, using *Dorj Argham*'s data (with their permission).
-
 * 2001-09-20, **Rial Sign** is proposed for encoding in Unicode, by Roozbeh Pournader of FarsiWeb Project. [[N2373](https://www.unicode.org/wg2/docs/n2373.pdf)]
+
+* 2002, **Persopedia**, an online resource for Persian poetry goes online, using *Dorj Argham*'s data (with their permission). [[archive.org](https://web.archive.org/web/20021130062056/http://persopedia.com:80/)] In 2005, the site switches to Unicode. [[archive.org](https://web.archive.org/web/20050124131541/http://persopedia.com:80/)]
 
 * 2003, **Sharif FarsiWeb, Inc.** started business. [[PC-Ref](http://persian-computing.org/references/Sharif-FarsiWeb-Inc/)]
 
