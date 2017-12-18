@@ -30,7 +30,7 @@ This page is a chronological history of Persian Computing.
 
 * 1992-12-06, **ISIRI 3342** becomes the Iranian standard for encoding of Persian text in computers. (ASCII-based 8-bit semantic/logical encoding.) [[standard](http://persian-computing.org/references/ISIRI/ISIRI-3342.html)] The standard introduces PSP (*Pseudo Space* or *فاصله مجازی*) as `0xA1` and PCN (*Pseudo Connection* or *اتصال مجازی*) as `0xA2`, which later become ZWNJ (U+200C ZERO WIDTH NON-JOINER) and ZWJ (U+200D ZERO WIDTH JOINER) in the Unicode Standard.
 
-* 1992, **The FarsiTeX Project** is formed, to develop **FarsiTeX**, a free Persian/English bidirectional typesetting system based on *Donald Knuth*'s TeX and *Leslie Lamport*'s LaTeX.
+* 1992, **The FarsiTeX Project** is formed, to develop **FarsiTeX**, a free Persian/English bidirectional typesetting system based on *Donald Knuth*'s TeX and *Leslie Lamport*'s LaTeX. [[FarsiTeX](persian-computing.org/farsitex/)]
 
 * 1994-08-29, **ISIRI 2901** is updated to incorporate new encoding by *ISIRI 3342*. [[standard](http://persian-computing.org/references/ISIRI/ISIRI-2901.html)]
 
