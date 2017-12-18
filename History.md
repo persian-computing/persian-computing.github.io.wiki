@@ -85,7 +85,7 @@ This page is a chronological history of Persian Computing.
 
 * 2017-07-05, **Persian Computing** website is moved to GitHub. [[PC](https://groups.google.com/forum/#!topic/persian-computing/OSKSPeNakfc)]
 
-* 2017, **Arabic Type-Making in the Machine Age** book by *Titus Nemeth* is published. [[Brill](http://www.brill.com/products/book/arabic-type-making-machine-age)]
+* 2017, **Arabic Type-Making in the Machine Age** (The Influence of Technology on the Form of Arabic Type, 1908–1993) book, by *Titus Nemeth*, is published. [[Brill](http://www.brill.com/products/book/arabic-type-making-machine-age)]
 
 * 2017, Persian keyboard is added to **Apple iOS**. [[BBC](http://www.bbc.com/news/technology-41355541)]
 
