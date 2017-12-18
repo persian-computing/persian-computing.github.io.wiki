@@ -36,7 +36,7 @@ This page is a chronological history of Persian Computing.
 
 * 1995, **Cinema '76**, one of the first Persian Multimedia CD-ROMs, with Persian HyperText, is released.
 
-* 1997/1998, **Negara**, a publishing platform for newspapers, with Persian full-text search, is made available to some publications, including *Khordad* and *Fath* newspapers. The system uses Windows-1256 encoding on both sides: the Windows native app for the back-office, and the public web interface powered by Microsoft IIS. [private conversation, [@behnam](https://github.com/behnam)'s collection)]
+* 1997/1998, **Negara**, a publishing platform for newspapers, with Persian full-text search, is made available to some publications, including *Khordad* and *Fath* newspapers. The system uses Windows-1256 encoding on both sides: the Windows native app for the back-office, and the public web interface powered by Microsoft IIS. [private conversation, [@behnam](https://github.com/behnam)'s collection]
 
 * 199x, Various Persian versions of Windows 3.1x (and Windows NT 3.1) released in Iran, each having their own 8-bit (and possibly Unicode-based 16-bit) encoding.
 
