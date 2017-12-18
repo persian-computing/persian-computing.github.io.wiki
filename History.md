@@ -51,7 +51,7 @@ This page is a chronological history of Persian Computing.
 
 * 2001-09-20, **Rial Sign** is proposed for encoding in Unicode, by Roozbeh Pournader of FarsiWeb Project. [[N2373](https://www.unicode.org/wg2/docs/n2373.pdf)]
 
-* 2002, **Persopedia**, an online resource for Persian poetry goes online, using *Dorj Argham*'s data (with their permission). [[archive.org](https://web.archive.org/web/20021130062056/http://persopedia.com:80/)]
+* 2002, **Persopedia**, an online library of Persian poetry goes online, using *Dorj Argham*'s data (with their permission), powered by Microsoft IIS. [[archive.org](https://web.archive.org/web/20021130062056/http://persopedia.com:80/)]
 
 * 2003, **Sharif FarsiWeb, Inc.** started business. [[PC-Ref](http://persian-computing.org/references/Sharif-FarsiWeb-Inc/)]
 
