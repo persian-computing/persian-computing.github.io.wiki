@@ -51,11 +51,13 @@ This page is a chronological history of Persian Computing.
 
 * 2001-09-20, **Rial Sign** is proposed for encoding in Unicode, by Roozbeh Pournader of FarsiWeb Project. [[N2373](https://www.unicode.org/wg2/docs/n2373.pdf)]
 
-* 2002, **Persopedia**, an online resource for Persian poetry goes online, using *Dorj Argham*'s data (with their permission). [[archive.org](https://web.archive.org/web/20021130062056/http://persopedia.com:80/)] In 2005, the site switches to Unicode. [[archive.org](https://web.archive.org/web/20050124131541/http://persopedia.com:80/)]
+* 2002, **Persopedia**, an online resource for Persian poetry goes online, using *Dorj Argham*'s data (with their permission). [[archive.org](https://web.archive.org/web/20021130062056/http://persopedia.com:80/)]
 
 * 2003, **Sharif FarsiWeb, Inc.** started business. [[PC-Ref](http://persian-computing.org/references/Sharif-FarsiWeb-Inc/)]
 
 * 2003-12-18, **ISIRI 6219** becomes the Iranian standard for encoding of Persian text in computers. (Unicode-based semantic/logical encoding.) [[standard](http://persian-computing.org/references/ISIRI/ISIRI-6219.html)]
+
+* 2005, **Persopedia** switches to Unicode. [[archive.org](https://web.archive.org/web/20050124131541/http://persopedia.com:80/)]
 
 * 2007-04-08, **ISIRI 9147** becomes the Iranian standard for Persian keyboard layout in computers. [[standard](http://persian-computing.org/references/ISIRI/ISIRI-9147.pdf)]
 
