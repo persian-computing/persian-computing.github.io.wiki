@@ -32,6 +32,10 @@ This page is a chronological history of Persian Computing.
 
 * 1994-08-29, **ISIRI 2901** is updated to incorporate new encoding by *ISIRI 3342*. [[standard](http://persian-computing.org/references/ISIRI/ISIRI-2901.html)]
 
+* 1995, **Cinema '76**, one of the first Persian Multimedia CD-ROMs, with Persian HyperText, is released.
+
+* 1997/1998, **Negara**, a publishing platform for newspapers, with Persian full-text search, is made available to some publications, including *Khordad* and *Fath* newspapers.
+
 * 199x, Various Persian versions of Windows 3.1x (and Windows NT 3.1) released in Iran, each having their own 8-bit (and possibly Unicode-based 16-bit) encoding.
 
 #### 2000's
@@ -40,7 +44,12 @@ This page is a chronological history of Persian Computing.
 
 * 2000, **FarsiWeb Project** started at Sharif University of Technology. [[PC-Ref](http://persian-computing.org/references/FarsiWeb-Project/)]
 
-* 2000, **Persian Computing** and **FarsiWeb** mailing lists were formed. [[partial archives](https://www.mail-archive.com/persiancomputing@lists.sharif.edu/)] [[partial archives](https://www.mail-archive.com/farsiweb@lists.sharif.edu/)]
+* 2000, **Persian Computing** and **FarsiWeb** mailing lists are formed. [[partial archives](https://www.mail-archive.com/persiancomputing@lists.sharif.edu/)] [[partial archives](https://www.mail-archive.com/farsiweb@lists.sharif.edu/)]
+
+* 2000-04-22, **Persian Digital Library**, goes online with a collection of Hafez poems, encoded in Unicode. A few months later,  Ahmad Shamlou's selected poems are added to the collection. [archive.org [homepage](https://web.archive.org/web/20000816230950/http://digilib.sharif.ac.ir/),
+ [news](https://web.archive.org/web/20000824121318/http://digilib.sharif.ac.ir:80/news.php)]
+
+* 2001, **Persopedia**, an online resource for Persian poetry goes online, using *Dorj Argham*'s data (with their permission).
 
 * 2001-09-20, **Rial Sign** is proposed for encoding in Unicode, by Roozbeh Pournader of FarsiWeb Project. [[N2373](https://www.unicode.org/wg2/docs/n2373.pdf)]
 
