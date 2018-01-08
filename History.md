@@ -20,7 +20,7 @@ This page is a chronological history of Persian Computing.
 
 * 1982, *Arab Standardization and Metrology Organization* publishes **ASMO 449**, a 7-Bit coded character set to encode the Arabic language, which later evolves into ISO/IEC 8859-6, the basis for Arabic script encoding in Unicode. [[ASMO 449](https://en.wikipedia.org/wiki/ASMO_449)] [[ASMO](https://en.wikipedia.org/wiki/Arab_Standardization_and_Metrology_Organization)]
 
-* 1983, **ParsNegar** word processor, a derivative of *Arabrite*, released for IBM PC and compatibles.
+* 1983, **ParsNegar** word processor, a derivative of *Arabrite*, released for IBM PC and compatibles. [NEEDS_REF]
 
 * 1986, *Arab Standardization and Metrology Organization* publishes **ASMO 708**, to be the 8-bit standard to be used in Arabic-speaking countries. The design of this character set was inspired by the previous 7-bit standard—ASMO 449—but it is not simply the 7-bit character set moved to the upper part; there are some differences. ASMO 708 is a bidirectional character set. The lower part of the character set differs from standard ISO 646 in the digits and in some punctuation. Depending on the context (whether the numbers are within Latin script or Arabic script), the digits are rendered either as Latin digits or Arabic digits. Also, depending on the context, symmetrical punctuation marks are reversed, i.e., whenever there is an opening punctuation mark, the shape is rendered differently according to the direction of the script. This standard was later registered as ECMA-114, ISO 8859-6, ISO/IEC 8859-6, and IR 127, and became the basis for Arabic block in Unicode. [[ISO/IEC 8859-6](https://en.wikipedia.org/wiki/ISO/IEC_8859-6)]
 
@@ -38,13 +38,19 @@ This page is a chronological history of Persian Computing.
 
 #### 1990's
 
+* 1990, **Farsi Code Set for Information Interchange (FSCII)** is created. [NEEDS_REF]
+
 * 1991, **Zarnegar** (first version) was released for DOS. [[Zarnegar](Zarnegar)] [[WP](https://en.wikipedia.org/wiki/Zarnegar_(word_processor))]
+
+* 1991, **ParsView**, a bilingual English/Persian graphical user interface (GUI) toolkit, based on Sun's XView. [NEEDS_REF]
 
 * 1992-07, **Dictionary search program (`dic.exe`)**, an English-to-Persian dictionary DOS-based application is released by *Virayeshgar Co. Ltd.* [[screenshot](http://persian-computing.org/references/DOS-Apps/DIC.png)]
 
 * 1992-12-06, **ISIRI 3342** becomes the Iranian standard for encoding of Persian text in computers. (ASCII-based 8-bit semantic/logical encoding.) [[standard](http://persian-computing.org/references/ISIRI/ISIRI-3342.html)] The standard introduces PSP (*Pseudo Space* or *فاصله مجازی*) as `0xA1` and PCN (*Pseudo Connection* or *اتصال مجازی*) as `0xA2`, which later become ZWNJ (U+200C ZERO WIDTH NON-JOINER) and ZWJ (U+200D ZERO WIDTH JOINER) in the Unicode Standard.
 
 * 1992, **The FarsiTeX Project** is formed, to develop **FarsiTeX**, a free Persian/English bidirectional typesetting system based on *Donald Knuth*'s TeX and *Leslie Lamport*'s LaTeX. [[FarsiTeX](http://persian-computing.org/farsitex/)]
+
+* 1993 **ParsTex**, a Persian typesetting system based on TeX. [NEEDS_REF] See also [[SF.net](https://sourceforge.net/projects/parstex/)] and [[P-C](https://groups.google.com/forum/#!topic/persian-computing/8Blqq8xNyDI)].
 
 * 1994-08-29, **ISIRI 2901** is updated to incorporate new encoding by *ISIRI 3342*. [[standard](http://persian-computing.org/references/ISIRI/ISIRI-2901.html)]
 
