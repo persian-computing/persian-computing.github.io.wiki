@@ -58,6 +58,8 @@ This page is a chronological history of Persian Computing.
 
 * 1997/1998, **Negara**, a publishing platform for newspapers, with Persian full-text search, is made available to some publications, including *Khordad* and *Fath* newspapers. The system uses Windows-1256 encoding on both sides: the Windows native app for the back-office, and the public web interface powered by Microsoft IIS. [private conversation, [@behnam](https://github.com/behnam)'s collection]
 
+* 1998, *International Systems Consultancy* has a new online home for **ParsNegar**. [[isc.com.au](https://web.archive.org/web/19980625124449/http://www.isc.com.au:80/)] [[isc.com.au](https://web.archive.org/web/19990203191616/http://www.isc.com.au:80/Products/ParsNegar/scrn-cap.htm)] ParsNegar 1.25 works in MS Windows (3.1 and 95, but not NT), comes with two extra Persian True-Type fonts, re-mappable keyboard layouts with on-screen keyboard, and online help. [[isc.com.au](https://web.archive.org/web/19980625124625/http://www.isc.com.au:80/products/ParsNegar/default.htm)]
+
 * 199x, Various Persian versions of Windows 3.1x (and Windows NT 3.1) released in Iran, each having their own 8-bit (and possibly Unicode-based 16-bit) encoding.
 
 #### 2000's
