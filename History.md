@@ -14,9 +14,13 @@ This page is a chronological history of Persian Computing.
 
 #### 1980's
 
+* 1980-12-01, *Gulf Data, Inc.* registers the **Arabrite** trademark for a dual language word and data processing computer system. [[trademarkia.com](https://www.trademarkia.com/arabrite-73288001.html)]
+
 * 1982, *DecoType* starts working on **Advanced Composition Engine (ACE)**.
 
 * 1982, *Arab Standardization and Metrology Organization* publishes **ASMO 449**, a 7-Bit coded character set to encode the Arabic language, which later evolves into ISO/IEC 8859-6, the basis for Arabic script encoding in Unicode. [[ASMO 449](https://en.wikipedia.org/wiki/ASMO_449)] [[ASMO](https://en.wikipedia.org/wiki/Arab_Standardization_and_Metrology_Organization)]
+
+* 1983, **ParsNegar** word processor, a derivative of *Arabrite*, released for IBM PC and compatibles.
 
 * 1986, *Arab Standardization and Metrology Organization* publishes **ASMO 708**, to be the 8-bit standard to be used in Arabic-speaking countries. The design of this character set was inspired by the previous 7-bit standard—ASMO 449—but it is not simply the 7-bit character set moved to the upper part; there are some differences. ASMO 708 is a bidirectional character set. The lower part of the character set differs from standard ISO 646 in the digits and in some punctuation. Depending on the context (whether the numbers are within Latin script or Arabic script), the digits are rendered either as Latin digits or Arabic digits. Also, depending on the context, symmetrical punctuation marks are reversed, i.e., whenever there is an opening punctuation mark, the shape is rendered differently according to the direction of the script. This standard was later registered as ECMA-114, ISO 8859-6, ISO/IEC 8859-6, and IR 127, and became the basis for Arabic block in Unicode. [[ISO/IEC 8859-6](https://en.wikipedia.org/wiki/ISO/IEC_8859-6)]
 
