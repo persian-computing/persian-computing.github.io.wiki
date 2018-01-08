@@ -12,6 +12,8 @@ This page is a chronological history of Persian Computing.
 
 * 1982, *DecoType* starts working on **Advanced Composition Engine (ACE)**.
 
+* 1982, *Arab Standardization and Metrology Organization* publishes **ASMO 449**, a 7-Bit coded character set to encode the Arabic language, which later evolves into ISO/IEC 8859-6, the basis for Arabic script encoding in Unicode. [[ASMO 449](https://en.wikipedia.org/wiki/ASMO_449)] [[ASMO](https://en.wikipedia.org/wiki/Arab_Standardization_and_Metrology_Organization)]
+
 * 1988-07-05, **ISIRI 2900** becomes the Iranian standard for encoding of Persian in computers. (ASCII-based 8-bit shape-based/visual encoding.) [[standard](http://persian-computing.org/references/ISIRI/ISIRI-2900.html)]
 
 * 1988-07-05, **ISIRI 2901** becomes the Iranian standard for Persian keyboard layout in computers. [[standard](http://persian-computing.org/references/ISIRI/ISIRI-2901.html)]
