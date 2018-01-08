@@ -4,6 +4,10 @@ This page is a chronological history of Persian Computing.
 
 ## Chronology
 
+#### 1960's
+
+* 1963, ASCII standard is published, later also registered as ISO/IEC 646 and ECMA 6, basis of all modern encoding systems. [[ASCII](https://en.wikipedia.org/wiki/ASCII)] [[ISO/IEC 646](https://en.wikipedia.org/wiki/ISO/IEC_646)]
+
 #### 1970's
 
 * 1973-01-11, **ISIRI 820** becomes the Iranian standard for Persian keyboard layout on typewriters. [[standard](http://persian-computing.org/references/ISIRI/ISIRI-820.html)]
