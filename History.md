@@ -16,6 +16,8 @@ This page is a chronological history of Persian Computing.
 
 * 1980-12-01, *Gulf Data, Inc.* registers the **Arabrite** trademark for a dual language word and data processing computer system. [[trademarkia.com](https://www.trademarkia.com/arabrite-73288001.html)]
 
+* 1981 Printer for the *Univac 1100/60* computer supports a [192-character Farsi/English character set](http://www.bitsavers.org/pdf/univac/1100/datapro/70C-877-12_8112_UNIVAC_1100_60.pdf).
+
 * 1982, *DecoType* starts working on **Advanced Composition Engine (ACE)**.
 
 * 1982, *Arab Standardization and Metrology Organization* publishes **ASMO 449**, a 7-Bit coded character set to encode the Arabic language, which later evolves into ISO/IEC 8859-6, the basis for Arabic script encoding in Unicode. [[ASMO 449](https://en.wikipedia.org/wiki/ASMO_449)] [[ASMO](https://en.wikipedia.org/wiki/Arab_Standardization_and_Metrology_Organization)]
