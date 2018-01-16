@@ -46,6 +46,8 @@ This page is a chronological history of Persian Computing.
 
 * 1991, **ParsView**, a bilingual English/Persian graphical user interface (GUI) toolkit, based on Sun's XView. [NEEDS_REF]
 
+* 1992-09-01, IBM code page [1097](https://www-01.ibm.com/software/globalization/cp/cp01097.html) "Farsi Bilingual - EBCDIC" ([GCSGID 01219](https://www-01.ibm.com/software/globalization/cs/cs01219.html)) and code page [1098](https://www-01.ibm.com/software/globalization/ccsid/ccsid1098.html) "FARSI - PC" ([GCSGID 01288](https://www-01.ibm.com/software/globalization/cs/cs01288.html)) registered.
+
 * 1992-07, **Dictionary search program (`dic.exe`)**, an English-to-Persian dictionary DOS-based application is released by *Virayeshgar Co. Ltd.* [[screenshot](http://persian-computing.org/references/DOS-Apps/DIC.png)]
 
 * 1992-12-06, **ISIRI 3342** becomes the Iranian standard for encoding of Persian text in computers. (ASCII-based 8-bit semantic/logical encoding.) [[standard](http://persian-computing.org/references/ISIRI/ISIRI-3342.html)] The standard introduces PSP (*Pseudo Space* or *فاصله مجازی*) as `0xA1` and PCN (*Pseudo Connection* or *اتصال مجازی*) as `0xA2`, which later become ZWNJ (U+200C ZERO WIDTH NON-JOINER) and ZWJ (U+200D ZERO WIDTH JOINER) in the Unicode Standard.
