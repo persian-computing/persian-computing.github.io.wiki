@@ -50,9 +50,9 @@ This page is a chronological history of Persian Computing.
 
 * 1992-09-01, IBM registers two sets of Coded Character Sets for Persian:
 
-  * **1097 (0449 hex): FARSI EBCDIC** [[IBM](https://www-01.ibm.com/software/globalization/ccsid/ccsid1097.html)] Coded Character Set, with **01097: Farsi Bilingual - EBCDIC** [[IBM](https://www-01.ibm.com/software/globalization/cp/cp01097.html)] Code Page and **01219: Farsi Bilingual - 190** [[IBM](https://www-01.ibm.com/software/globalization/cs/cs01219.html)] Character Set.
+  * Coded Character Set **1097 (0449 hex): FARSI EBCDIC** [[IBM](https://www-01.ibm.com/software/globalization/ccsid/ccsid1097.html)], with **01097: Farsi Bilingual - EBCDIC** [[IBM](https://www-01.ibm.com/software/globalization/cp/cp01097.html)] Code Page and **01219: Farsi Bilingual - 190** [[IBM](https://www-01.ibm.com/software/globalization/cs/cs01219.html)] Character Set.
 
-  * **1098 (044A hex): FARSI - PC** [[IBM](https://www-01.ibm.com/software/globalization/ccsid/ccsid1098.html)] Coded Character Set, with **0109: Farsi - Personal Computer** [[IBM](https://www-01.ibm.com/software/globalization/cp/cp01098.html)] Code Page, and **01288: Farsi, PC Data** [[IBM](https://www-01.ibm.com/software/globalization/cs/cs01288.html)] and **01285: Farsi, PC Display** [[IBM](https://www-01.ibm.com/software/globalization/cs/cs01285.html)] Character Sets.
+  * Coded Character Set **1098 (044A hex): FARSI - PC** [[IBM](https://www-01.ibm.com/software/globalization/ccsid/ccsid1098.html)], with **0109: Farsi - Personal Computer** [[IBM](https://www-01.ibm.com/software/globalization/cp/cp01098.html)] Code Page, and **01288: Farsi, PC Data** [[IBM](https://www-01.ibm.com/software/globalization/cs/cs01288.html)] and **01285: Farsi, PC Display** [[IBM](https://www-01.ibm.com/software/globalization/cs/cs01285.html)] Character Sets.
 
 * 1992-07, **Dictionary search program (`dic.exe`)**, an English-to-Persian dictionary DOS-based application is released by *Virayeshgar Co. Ltd.* [[screenshot](http://persian-computing.org/references/DOS-Apps/DIC.png)]
 
