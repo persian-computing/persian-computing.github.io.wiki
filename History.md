@@ -16,7 +16,7 @@ This page is a chronological history of Persian Computing.
 
 * 1980-12-01, *Gulf Data, Inc.* registers the **Arabrite** trademark for a dual language word and data processing computer system. [[trademarkia.com](https://www.trademarkia.com/arabrite-73288001.html)]
 
-* 1981, **Printer F1537-20** for the *Sperry Univac 1100/60 System*, the first mainframe to make use of multi-processor architecture, supports a 192-character Farsi/English character set. [bitsavers.org](http://www.bitsavers.org/pdf/univac/1100/datapro/70C-877-12_8112_UNIVAC_1100_60.pdf)
+* 1981, **Printer F1537-20** for the *Sperry Univac 1100/60 System*, the first mainframe to make use of multi-processor architecture, supports a 192-character Farsi/English character set. [bitsavers.org][(http://www.bitsavers.org/pdf/univac/1100/datapro/70C-877-12_8112_UNIVAC_1100_60.pdf)]
 
 * 1982, *DecoType* starts working on **Advanced Composition Engine (ACE)**.
 
