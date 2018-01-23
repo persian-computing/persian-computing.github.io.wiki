@@ -48,13 +48,13 @@ This page is a chronological history of Persian Computing.
 
 * 1991, **ParsView**, a bilingual English/Persian graphical user interface (GUI) toolkit, based on Sun's XView. [NEEDS_REF]
 
+* 1992-07, **Dictionary search program (`dic.exe`)**, an English-to-Persian dictionary DOS-based application is released by *Virayeshgar Co. Ltd.* [[screenshot](http://persian-computing.org/references/DOS-Apps/DIC.png)]
+
 * 1992-09-01, IBM registers two sets of Coded Character Sets for Persian:
 
   * Coded Character Set **1097 (0449 hex): FARSI EBCDIC** [[IBM](https://www-01.ibm.com/software/globalization/ccsid/ccsid1097.html)], with **01097: Farsi Bilingual - EBCDIC** [[IBM](https://www-01.ibm.com/software/globalization/cp/cp01097.html)] Code Page and **01219: Farsi Bilingual - 190** [[IBM](https://www-01.ibm.com/software/globalization/cs/cs01219.html)] Character Set.
 
   * Coded Character Set **1098 (044A hex): FARSI - PC** [[IBM](https://www-01.ibm.com/software/globalization/ccsid/ccsid1098.html)], with **0109: Farsi - Personal Computer** [[IBM](https://www-01.ibm.com/software/globalization/cp/cp01098.html)] Code Page, and **01288: Farsi, PC Data** [[IBM](https://www-01.ibm.com/software/globalization/cs/cs01288.html)] and **01285: Farsi, PC Display** [[IBM](https://www-01.ibm.com/software/globalization/cs/cs01285.html)] Character Sets.
-
-* 1992-07, **Dictionary search program (`dic.exe`)**, an English-to-Persian dictionary DOS-based application is released by *Virayeshgar Co. Ltd.* [[screenshot](http://persian-computing.org/references/DOS-Apps/DIC.png)]
 
 * 1992-12-06, **ISIRI 3342** becomes the Iranian standard for encoding of Persian text in computers. (ASCII-based 8-bit semantic/logical encoding.) [[standard](http://persian-computing.org/references/ISIRI/ISIRI-3342.html)] The standard introduces PSP (*Pseudo Space* or *فاصله مجازی*) as `0xA1` and PCN (*Pseudo Connection* or *اتصال مجازی*) as `0xA2`, which later become ZWNJ (U+200C ZERO WIDTH NON-JOINER) and ZWJ (U+200D ZERO WIDTH JOINER) in the Unicode Standard.
 
