@@ -60,7 +60,7 @@ This page is a chronological history of Persian Computing.
 
 * 1992, **The FarsiTeX Project** is formed, to develop **FarsiTeX**, a free Persian/English bidirectional typesetting system based on *Donald Knuth*'s TeX and *Leslie Lamport*'s LaTeX. [[FarsiTeX](http://persian-computing.org/farsitex/)]
 
-* 1993-04 First volume of **Farsi Computing Review**, a quarterly journal on *Farsi Computing* is published by *Information Society of Iran*, in co-operation with *BRAIN Computer Systems Group*, edited by *Amin Mohadjer*. [[pdf](http://persian-computing.org/archives/Information-Society-of-Iran/1993-04-Farsi-Computing-Review-Volume-1-Number-1.pdf)] This volume contains five articles:
+* 1993-04, First volume of **Farsi Computing Review**, a quarterly journal on *Farsi Computing* is published by *Information Society of Iran*, in co-operation with *BRAIN Computer Systems Group*, edited by *Amin Mohadjer*. [[pdf](http://persian-computing.org/archives/Information-Society-of-Iran/1993-04-Farsi-Computing-Review-Volume-1-Number-1.pdf)] This volume contains five articles:
 
   * *A Persian Codeset for Information Interchange*, S. Kazemi & M. Mohsen Zadeh.
   * *Farsi Computing: An Overview*, A. Mohadjer.
