@@ -93,11 +93,15 @@ This page is a chronological history of Persian Computing.
 
 * 2001-09-20, **Rial Sign** is proposed for encoding in Unicode, by Roozbeh Pournader of FarsiWeb Project. [[N2373](https://www.unicode.org/wg2/docs/n2373.pdf)]
 
+* 2002, *IRNIC*, the registry of dot-IR (`.ir`), starts working on the **Persian Domain Name projects**. [[IRNIC](http://persian-computing.org/archives/IRNIC/2004-12-01-persian-domain-names-project-irnic.pdf)]
+
 * 2002, **Persopedia**, an online library of Persian poetry goes online, using *Dorj Argham*'s data (with their permission), powered by Microsoft IIS. [[archive.org](https://web.archive.org/web/20021130062056/http://persopedia.com:80/)]
 
 * 2003, **Sharif FarsiWeb, Inc.** started business. [[PC-Ref](http://persian-computing.org/references/Sharif-FarsiWeb-Inc/)]
 
 * 2003-12-18, **ISIRI 6219** becomes the Iranian standard for encoding of Persian text in computers. (Unicode-based semantic/logical encoding.) [[standard](http://persian-computing.org/references/ISIRI/ISIRI-6219.html)]
+
+* 2005-12, *IRNIC*, the registry of dot-IR (`.ir`) and dot-Iran (`‏.ایران`) Country-Code Top-Level Domains, starts the **test bed for Persian Internationalized Domain Names (IDNs)**. [[IRNIC](http://persian-computing.org/archives/IRNIC/2004-12-01-persian-domain-names-project-irnic.pdf)] [[IRNIC](http://persian-computing.org/archives/IRNIC/2011-08-six-years-of-persian-domain-names.pdf)]
 
 * 2005, **Persopedia** switches to Unicode. [[archive.org](https://web.archive.org/web/20050124131541/http://persopedia.com:80/)]
 
@@ -112,6 +116,8 @@ This page is a chronological history of Persian Computing.
 * 2009-06-30, First official version of **Persian Firefox** is released by Mozilla. [[mozilla.org](https://website-archive.mozilla.org/www.mozilla.org/firefox_releasenotes/en-US/firefox/3.5/releasenotes/)]
 
 #### 2010's
+
+* 2010, *ICANN* approved *IRNIC*'s proposal for the dot-Iran (`‏.ایران`) IDN ccTLD, pending the final step of String Delegation. [[ICANN](https://web.archive.org/save/https://www.icann.org/news/announcement-2010-10-15-en)]
 
 * 2011-08-10, *Behnam Esfahbod* publishes two keyboard layouts for Windows, *ISIRI 9147* and *Enhanced Microsoft Persian* layout, supporting ZWNJ on *Shift-Space* position. [[PC](https://groups.google.com/forum/#!topic/persian-computing/m9UvMNbFE7A)]
 
