@@ -17,6 +17,15 @@ Same as Microsoft Persian keyboard layout but also has *Zero Width Non-Joiner* (
 
 * [Enhanced Microsoft Persian Keyboard (Version 2.0).zip](https://github.com/persian-computing/persian-computing.github.io/raw/master/download/Enhanced_Microsoft_Persian_Keyboard_(Version_2.0).zip)
 
+### Persian Keyboard in Linux
+
+Most Linux distros use some version of XKeyboard for their keyboard layout management.
+
+In XKeyboard, Iranian Standard keyboard layout ([ISIRI 9147](http://persian-computing.org/references/ISIRI/ISIRI-9147.pdf)) have been available since 2002–2003.
+
+As of 2021, the layout is available on XKeyboard at <https://cgit.freedesktop.org/xkeyboard-config/tree/symbols/ir>.
+
+
 ## History
 
 ### Iranian Standards
